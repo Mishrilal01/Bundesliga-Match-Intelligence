@@ -17,6 +17,16 @@ docker compose up -d
 
 Use `--offline` with the cached submission bundle. For a fresh code checkout, omit `--offline` for the initial run to fetch the 32 season feeds and 32 standings responses. The app opens at [localhost:8501](http://localhost:8501). On macOS or Linux, replace `.venv\Scripts\python` with `.venv/bin/python` and use `cp .env.example .env`.
 
+## Deploy to Streamlit Community Cloud
+
+The dashboard requires a reachable PostgreSQL database; the PostgreSQL server on your computer is not accessible to Streamlit Cloud. Provision a hosted PostgreSQL database, then add its connection URL as `DATABASE_URL` in the app's Streamlit Cloud **Settings > Secrets**:
+
+```toml
+DATABASE_URL = "postgresql+psycopg2://USER:PASSWORD@HOST:PORT/DATABASE"
+```
+
+From a trusted local machine with the project dependencies installed, set `DATABASE_URL` to that same hosted database URL and run `.venv\Scripts\python -m src.pipeline --mode full --offline` to create the schema and load the bundled snapshots. Keep the connection URL private; do not commit it to the repository. Then deploy `app/main.py` from the repository root.
+
 A full run rebuilds the warehouse and marts from the effective cached snapshots. A repeat incremental run on unchanged data performs checks and writes its audit rows while keeping warehouse and mart row counts stable. On an open season, incremental mode polls matchday change dates and downloads only new, unfinished or changed day payloads. Completed historical seasons use their cached snapshots. Use a new raw directory when deliberately collecting a fresh archive. Set `OPENLIGADB_CONTACT` to a contact address or project URL for online requests, and schedule the centralized refresh sparingly according to OpenLigaDB’s terms.
 
 ```powershell

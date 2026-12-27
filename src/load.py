@@ -6,6 +6,7 @@ from sqlalchemy import create_engine, text
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.engine import make_url
 from sqlalchemy.sql import table, column
+from streamlit.errors import StreamlitSecretNotFoundError
 
 from .extract import ROOT
 
@@ -17,7 +18,13 @@ def engine():
     load_dotenv(ROOT / ".env")
     url = os.getenv("DATABASE_URL")
     if not url:
-        raise RuntimeError("Set DATABASE_URL in .env before starting the pipeline.")
+        try:
+            from streamlit import secrets
+            url = secrets.get("DATABASE_URL")
+        except StreamlitSecretNotFoundError:
+            pass
+    if not url:
+        raise RuntimeError("Set DATABASE_URL in .env, the environment, or Streamlit secrets.")
     if make_url(url).get_backend_name() != "postgresql":
         raise ValueError("Bundesliga Match Intelligence requires PostgreSQL.")
     return create_engine(url, pool_pre_ping=True, connect_args={"options": "-c timezone=UTC"})
