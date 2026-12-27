@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Bundesliga Match Intelligence</title><style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html { background: #e8edf4; color: #18243b; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; font-size: 10.4pt; line-height: 1.4; }
+.page { background: white; position: relative; width: 210mm; min-height: 297mm; margin: 8mm auto;
+  padding: 13mm 15mm 17mm; page-break-after: always; }
+.page:last-child { page-break-after: auto; }
+header, footer { display: flex; justify-content: space-between; align-items: center; font-weight: 700;
+  font-size: 8.1pt; letter-spacing: .04em; }
+header small, footer { color: #576881; }
+.hair { height: 2px; background: #b5253c; margin: 9px 0 18px; }
+footer { position: absolute; bottom: 8mm; left: 15mm; right: 15mm; border-top: 1px solid #dfe5ee; padding-top: 8px; }
+.eyebrow { color: #9b223b; font-size: 8.2pt; letter-spacing: .14em; font-weight: 800; margin: 0 0 5px; }
+h1 { font-size: 29pt; line-height: 1.02; margin: 0 0 11px; letter-spacing: -.04em; }
+.page:first-child h1 { font-size: 44pt; }
+.subtitle { color: #4b5d76; font-size: 12.4pt; line-height: 1.3; margin: 5px 0 14px; }
+h2 { font-size: 14pt; line-height: 1.1; margin: 16px 0 5px; letter-spacing: -.015em; }
+p { margin: 6px 0 10px; }
+.cards, .flow { display: flex; gap: 10px; justify-content: space-between; margin: 15px 0; align-items: stretch; }
+.cards div { flex: 1; border-radius: 7px; background: #f0f3f8; padding: 9px 12px 10px; border-left: 3px solid #b5253c; }
+.cards b, .cards span { display: block; }
+.cards b { font-size: 25pt; line-height: 1.1; }
+.cards span { font-size: 9pt; color: #4b5d76; }
+.flow { justify-content: flex-start; gap: 8px; align-items: center; }
+.flow span { background: #f0f3f8; padding: 7px 12px; border-radius: 5px; font-weight: 700; }
+.flow i { font-style: normal; color: #b5253c; }
+figure { margin: 9px 0 13px; break-inside: avoid; }
+figure img { width: 100%; display: block; object-fit: contain; max-height: 265px; }
+figcaption, .source { color: #4b5d76; font-size: 8.6pt; margin: 5px 0 0; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0 10px; font-size: 9.5pt; }
+th { background: #1e2d47; color: #fff; text-align: left; }
+td, th { padding: 6px 8px; border-bottom: 1px solid #e0e6ef; line-height: 1.25; }
+tr:nth-child(even) td { background: #f5f7fa; }
+.dense th, .dense td { padding: 3px 8px; font-size: 8.8pt; }
+.compact-figure img { max-height: 241px; border: 1px solid #e1e7f1; border-radius: 5px; }
+a { color: #892640; text-decoration: underline; text-underline-offset: 2px; }
+@media print { html { background: white; } .page { margin: 0; } }
+</style></head><body><section class="page"><header>Bundesliga Match Intelligence <small>CAPSTONE REPORT</small></header><div class="hair"></div><p class="eyebrow">EXECUTIVE SUMMARY</p><h1>Bundesliga<br>Match Intelligence</h1>
+<p class="subtitle">Elo ratings, season forecasts and home advantage in German league football</p>
+<div class="cards"><div><b>9,792</b><span>scored fixtures</span></div>
+<div><b>32</b><span>complete league-seasons</span></div>
+<div><b>10,000</b><span>simulations per round</span></div></div>
+<figure><img src="evidence/home-win-trends.png" alt="Seasonal home win rates in the two divisions"><figcaption>Home wins as a share of finished fixtures. Shading marks the 2020/21 season.</figcaption></figure>
+<h2>Home advantage varied by division and period</h2>
+<p>Bundesliga home teams won 31.7% of matches after the closed-door 2019/20 restart, compared with 43.0% before the shutdown. The 2. Bundesliga moved from 41.3% to 43.2% across the same windows. Season-level data and incomplete attendance restrict what can be attributed to crowds.</p>
+<h2>Elo improved both held-out forecasts</h2>
+<p>The three-outcome Brier score fell from 0.6504 to 0.6085 in the Bundesliga and from 0.6513 to 0.6363 in the 2. Bundesliga. The improvement was larger in the top division.</p>
+<p class="source">Source data and attribution <a href="https://www.openligadb.de/">OpenLigaDB contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a></p>
+<footer><span>OPENLIGADB · 2010/11–2025/26</span><span>01 / 07</span></footer></section><section class="page"><header>Bundesliga Match Intelligence <small>CAPSTONE REPORT</small></header><div class="hair"></div><p class="eyebrow">DATA PLATFORM</p><h1>From cached fixtures to SQL</h1>
+<p class="subtitle">One command runs collection, normalization, validation, modelling and publication.</p>
+<div class="flow"><span>OpenLigaDB</span><i>→</i><span>Raw JSON</span><i>→</i><span>PostgreSQL</span><i>→</i><span>Streamlit</span></div>
+<figure><img src="evidence/warehouse-er.png" alt="Core entity relationships"><figcaption>Core entity relationships. Each arrow points from the referenced entity toward the dependent relation. See the data dictionary for all foreign keys.</figcaption></figure>
+<table><thead><tr><th>Layer</th><th>Grain and responsibility</th></tr></thead><tbody><tr><td>Dimensions</td><td>League, league-season, team and venue reference data.</td></tr><tr><td>Facts</td><td>9,792 matches and 27,982 usable cumulative goal events.</td></tr><tr><td>Reconciliation</td><td>576 reported club totals compared with match-derived tables.</td></tr><tr><td>Model and simulation</td><td>19,584 club-match Elo rows, 9,792 predictions and 20,160 team-round forecasts.</td></tr><tr><td>Operations</td><td>Step-level execution log, quality results and source fingerprints.</td></tr></tbody></table>
+<h2>Retry and replay behavior</h2>
+<p>Extraction preserves the 64 responses and stores refreshed day payloads separately. Full mode can run offline. Incremental mode uses matchday change dates for open seasons and source fingerprints for database changes. Each changed fixture’s goal set is replaced atomically.</p>
+<p>Prefect and the Python runner use the same stages. The warehouse checks run before mart publication, and any error during mart validation rolls back the candidate mart transaction.</p>
+<p class="source"><a href="data-dictionary.md">Full data dictionary and ER diagram</a> · <a href="../sql/03_analysis_queries.sql">SQL analysis</a></p>
+<footer><span>OPENLIGADB · 2010/11–2025/26</span><span>02 / 07</span></footer></section><section class="page"><header>Bundesliga Match Intelligence <small>CAPSTONE REPORT</small></header><div class="hair"></div><p class="eyebrow">DATA VALIDATION</p><h1>A legacy API table returned zero points</h1>
+<p>Matches reconstruct the same standings position and points as the API for all 558 clubs in the other 31 league-seasons. The 2010/11 2. Bundesliga endpoint reports zero played games, goals and points for every club. Its fixtures store the final as a named type-0 result, a likely reason for the standings endpoint failure.</p>
+<div class="dense"><table><thead><tr><th>Club</th><th>API pts</th><th>Match pts</th><th>Difference</th></tr></thead><tbody><tr><td>Hertha BSC</td><td>0</td><td>74</td><td>+74</td></tr><tr><td>FC Augsburg</td><td>0</td><td>65</td><td>+65</td></tr><tr><td>VfL Bochum</td><td>0</td><td>65</td><td>+65</td></tr><tr><td>SpVgg Greuther Fürth</td><td>0</td><td>61</td><td>+61</td></tr><tr><td>Erzgebirge Aue</td><td>0</td><td>56</td><td>+56</td></tr><tr><td>Energie Cottbus</td><td>0</td><td>55</td><td>+55</td></tr><tr><td>Fortuna Düsseldorf</td><td>0</td><td>53</td><td>+53</td></tr><tr><td>MSV Duisburg</td><td>0</td><td>52</td><td>+52</td></tr><tr><td>TSV 1860 München</td><td>0</td><td>52</td><td>+52</td></tr><tr><td>Alemannia Aachen</td><td>0</td><td>48</td><td>+48</td></tr><tr><td>1. FC Union Berlin</td><td>0</td><td>42</td><td>+42</td></tr><tr><td>SC Paderborn 07</td><td>0</td><td>39</td><td>+39</td></tr><tr><td>FSV Frankfurt</td><td>0</td><td>38</td><td>+38</td></tr><tr><td>FC Ingolstadt 04</td><td>0</td><td>37</td><td>+37</td></tr><tr><td>Karlsruher SC</td><td>0</td><td>33</td><td>+33</td></tr><tr><td>VfL Osnabrück</td><td>0</td><td>31</td><td>+31</td></tr><tr><td>Rot-Weiss Oberhausen</td><td>0</td><td>28</td><td>+28</td></tr><tr><td>DSC Arminia Bielefeld</td><td>0</td><td>20</td><td>+20</td></tr></tbody></table></div>
+<p>All 18 differences share the zero-table exception. The DFB lists administrative deductions of two points for TSV 1860 München and three for Arminia Bielefeld. Their regulated totals are 50 and 17. The match-derived table preserves the earned totals of 52 and 20.</p>
+<h2>Goal events and attendance</h2>
+<p>367 matches (3.75%) have a goal-row count different from the final score. Missing events account for 264 cases, including 152 with no goal rows at all. The other 103 have excess events. One malformed event lacked cumulative scores and remains in raw JSON. Goal-sequence analyses require a chain that reconciles to the final score, with a separate halftime fallback for comebacks.</p>
+<p class="source"><a href="https://datencenter.dfb.de/competitions/2-bundesliga/seasons/2010-2011/matchday">DFB Data Center, 2010/11 deductions</a> · <a href="evidence/sql_results.zip">Queries 11 and 12</a></p>
+<footer><span>OPENLIGADB · 2010/11–2025/26</span><span>03 / 07</span></footer></section><section class="page"><header>Bundesliga Match Intelligence <small>CAPSTONE REPORT</small></header><div class="hair"></div><p class="eyebrow">MODEL EVALUATION</p><h1>Elo beats the historical baseline</h1>
+<p class="subtitle">Train on 2010/11–2018/19, evaluate on 2019/20–2025/26.</p>
+<table><thead><tr><th>Division</th><th>Test fixtures</th><th>Elo Brier</th><th>Baseline Brier</th><th>Reduction</th></tr></thead><tbody><tr><td>Bundesliga</td><td>2142</td><td>0.6085</td><td>0.6504</td><td>6.4%</td></tr><tr><td>2. Bundesliga</td><td>2142</td><td>0.6363</td><td>0.6513</td><td>2.3%</td></tr></tbody></table>
+<figure><img src="evidence/match-calibration-plot.png" alt="Held-out reliability diagrams for home, draw and away probabilities"><figcaption>Each point shows a populated 10-percentage-point bin. Marker area grows with the sample size. The dotted line marks perfect reliability.</figcaption></figure>
+<h2>Model design</h2>
+<p>Clubs start at 1500. Top-flight promotions enter at the returning clubs’ league-average rating. A shared training grid selected K = 8 and a home bonus of 40 Elo points. Training means of 1.461 and 1.333 neutral goals per club set the respective scoring levels. Opposing exponents shift home and away Poisson means with the Elo gap.</p>
+<p>Ratings settle when results are available, estimated as 135 minutes after kickoff. A pytest mutates future and overlapping results to check that earlier ratings stay fixed. The comparison baseline uses training-period home, draw and away rates for each league.</p>
+<h2>Where precision weakens</h2>
+<p>The higher-probability team won 50.4% of top-flight matches and 45.3% of second-tier matches. In the Bundesliga away outcome’s 10–20% bin, the model averaged 15.3% while away teams won 21.1% of the time. Independent goals, a constant home bonus and a single latent strength per club limit the model’s precision.</p>
+<p class="source"><a href="evidence/sql_results.zip">Queries 17, 20 and 21</a></p>
+<footer><span>OPENLIGADB · 2010/11–2025/26</span><span>04 / 07</span></footer></section><section class="page"><header>Bundesliga Match Intelligence <small>CAPSTONE REPORT</small></header><div class="hair"></div><p class="eyebrow">SEASON FORECASTS</p><h1>Forecasting the last ten rounds</h1>
+<p>For each cutoff, the simulator adds known results to 10,000 independent sets of remaining scores. It holds Elo fixed at the cutoff, then ranks by points, goal difference and goals scored. Four-decimal probability shares describe finish positions. Bottom three includes the playoff place.</p>
+<figure><img src="evidence/title-race-detail.png" alt="Live Title Race page with league, season and snapshot filters"><figcaption>The app shows how forecasts move as results enter the table. The round 24 snapshot leaves ten nominal rounds.</figcaption></figure>
+<h2>Round 24 held-out scoring</h2>
+<table><thead><tr><th>Division</th><th>Title model / uniform</th><th>Top four model / uniform</th><th>Bottom three model / uniform</th></tr></thead><tbody><tr><td>Bundesliga</td><td>0.0003 / 0.0525</td><td>0.0330 / 0.1728</td><td>0.0658 / 0.1389</td></tr><tr><td>2. Bundesliga</td><td>0.0395 / 0.0525</td><td>0.0412 / 0.1728</td><td>0.0703 / 0.1389</td></tr></tbody></table>
+<p>In 2022/23, Bayern’s title odds moved from 92.0% at round 24 to 15.1% at round 33. Bayern won on goal difference after both clubs finished on 71 points.</p><p>Each division contributes seven test seasons and 126 club-season outcomes. Uniform baselines assign 1/18, 4/18 and 3/18 to each club. These baselines establish a reference against equal chances. Seven champions per league give limited evidence for the title probabilities. Before 2019/20, charts are historical reconstructions using parameters fitted over the full training period.</p>
+<p class="source"><a href="evidence/sql_results.zip">Query 23</a></p>
+<footer><span>OPENLIGADB · 2010/11–2025/26</span><span>05 / 07</span></footer></section><section class="page"><header>Bundesliga Match Intelligence <small>CAPSTONE REPORT</small></header><div class="hair"></div><p class="eyebrow">FOOTBALL INSIGHTS</p><h1>Home wins fell after the top-flight restart</h1>
+<table><thead><tr><th>Division</th><th>Before shutdown</th><th>Closed-door restart</th><th>Change</th></tr></thead><tbody><tr><td>Bundesliga</td><td>43.0% (n=223)</td><td>31.7% (n=82)</td><td>-11.3 pp</td></tr><tr><td>2. Bundesliga</td><td>41.3% (n=225)</td><td>43.2% (n=81)</td><td>+1.9 pp</td></tr></tbody></table>
+<p>The policy windows end before 11 March 2020 and start again on 16 May. The split excludes one intervening Bundesliga fixture. The DFL records the 2019/20 restart as closed-door football and notes that much of the following season was also played behind closed doors.</p>
+<h2>2020/21 attendance field</h2>
+<p>In the Bundesliga, the requested zero-or-missing proxy gives 41.0% home wins across 295 matches. Across all matches the home win shares were 40.2% in 2019/20, 42.2% in 2020/21 and 46.7% in 2021/22. Only 3 of the 295 proxy matches explicitly report zero attendance. The 2. Bundesliga’s proxy gives 44.4% across 295 matches, all with missing attendance.</p>
+<p>The archive lacks attendance for 7,220 of 9,792 fixtures. Among reported values, the attendance-to-home-points correlations were 0.131 and 0.068 for the two divisions. The comparisons omit differences in opposition strength, schedule and coverage.</p>
+<h2>Other signals in the fixture history</h2>
+<table><thead><tr><th>Finding</th><th>Verified result</th></tr></thead><tbody><tr><td>Lowest home win share</td><td>Bundesliga 38.6% in 2024/25. 2. Bundesliga 38.9% in 2021/22.</td></tr><tr><td>Halftime lead conversion</td><td>Top flight 78.7% at home and 71.1% away. Second tier 76.3% and 65.7%.</td></tr><tr><td>Biggest deficit overcome</td><td>Three goals. Mainz beat Wolfsburg 4–3 in 2010/11.</td></tr><tr><td>Highest scoring round</td><td>46 goals, 2. Bundesliga, matchday 32 of 2020/21.</td></tr><tr><td>Longest unbeaten run</td><td>Bayern, 53 matches from November 2012 through March 2014.</td></tr></tbody></table>
+<p class="source"><a href="https://media.dfl.de/sites/3/2022/04/EN_DFL_Wirtschaftsreport_2022_S.pdf#page=13">DFL Economic Report 2022, pandemic consequences</a> · <a href="evidence/sql_results.zip">SQL results</a></p>
+<footer><span>OPENLIGADB · 2010/11–2025/26</span><span>06 / 07</span></footer></section><section class="page"><header>Bundesliga Match Intelligence <small>CAPSTONE REPORT</small></header><div class="hair"></div><p class="eyebrow">VERIFICATION</p><h1>Operational evidence</h1>
+<h2>Rolling form query in PostgreSQL 18</h2>
+<table><thead><tr><th>Bayern form probe</th><th>Median execution</th><th>Shared blocks at median</th></tr></thead><tbody><tr><td>Before form indexes</td><td>6.280 ms</td><td>371</td></tr><tr><td>After form indexes</td><td>0.702 ms</td><td>10</td></tr></tbody></table>
+<p>Nine executions per condition used identical SQL and fixture data. The home side moved from a bitmap heap scan and the away side from a sequential scan to two club-specific index-only scans. A separate text-plan pair recorded 5.545 ms before and 1.034 ms after.</p>
+<div class="compact-figure"><figure><img src="evidence/etl-run-log-detail.png" alt="Streamlit view of etl_run_log"><figcaption>ETL log with stage status and row counts. A repeated cached incremental run wrote zero fact and mart rows.</figcaption></figure></div>
+<div class="compact-figure"><figure><img src="evidence/dq-results-detail.png" alt="Streamlit view of dq_results"><figcaption>Latest check per rule. All 18 error checks passed. Three warnings document known source coverage gaps.</figcaption></figure></div>
+<p class="source"><a href="evidence/rolling_form_before.txt">Before plan</a> · <a href="evidence/rolling_form_after.txt">After plan</a> · <a href="evidence/verification_metrics.json">Verification metrics</a> · <a href="demo.md">Ten-minute demo</a></p>
+<footer><span>OPENLIGADB · 2010/11–2025/26</span><span>07 / 07</span></footer></section></body></html>

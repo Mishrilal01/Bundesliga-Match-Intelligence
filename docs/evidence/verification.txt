@@ -1,0 +1,22 @@
+Bundesliga Match Intelligence | Verification
+
+Source coverage          32 match payloads and 32 league-table payloads
+Complete seasons        32 of 32 with 306 finished fixtures each
+Warehouse               9,792 matches, 27,982 goal rows, 55 clubs
+Forecasts               9,792 pre-kickoff forecasts and 20,160 round/team simulation rows
+
+Checks performed
+- Full offline run against an initially empty PostgreSQL 18 database succeeded.
+- Repeated offline incremental runs reported zero fact and mart writes.
+- The Prefect incremental flow completed all nine named stages.
+- Pytest passed 18 tests, including a hand-calculated PostgreSQL table and rolling form,
+  chronological leakage tests, and navigation through all seven Streamlit pages.
+- All numbered statements in sql/03_analysis_queries.sql ran successfully.
+- The PostgreSQL custom dump restored into an empty test database.
+  The restored database returned 9,792 matches, 27,982 goals and 20,160 simulation rows.
+- All 18 ERROR quality rules passed. Three WARN checks recorded source coverage issues.
+- Headless Chromium rendered the dashboard and the final seven-page report.
+
+See verification_metrics.json, the rolling-form plans, SQL result exports and screenshots
+in this directory. Runtime and index timings depend on the machine and PostgreSQL cache state.
+

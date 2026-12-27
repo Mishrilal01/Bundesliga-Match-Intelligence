@@ -1,0 +1,10 @@
+Source data: OpenLigaDB contributors (https://www.openligadb.de/).
+Source API and Swagger: https://api.openligadb.de/.
+Open Database License (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/.
+Database contents: https://opendatacommons.org/licenses/dbcl/1-0/.
+
+The source snapshots, normalized PostgreSQL database and exported data are supplied under
+the ODbL. This notice covers the data. Third-party club badge URLs are source metadata.
+The dashboard fetches no club badges. The data can be retrieved from the cached JSON
+files packaged with the submission or reconstructed with the repository pipeline.
+Provider terms: https://openligadb.de/en/terms-of-use

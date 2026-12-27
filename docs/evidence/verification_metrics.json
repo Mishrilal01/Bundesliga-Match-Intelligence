@@ -1,0 +1,6288 @@
+{
+  "benchmark": [
+    {
+      "stage": "before",
+      "median_ms": 6.28,
+      "execution_samples_ms": [
+        6.28,
+        7.02,
+        5.674,
+        6.764,
+        6.266,
+        6.32,
+        5.383,
+        5.372,
+        6.461
+      ],
+      "shared_blocks": 371
+    },
+    {
+      "stage": "after",
+      "median_ms": 0.702,
+      "execution_samples_ms": [
+        1.052,
+        0.763,
+        0.723,
+        0.696,
+        0.699,
+        0.696,
+        0.789,
+        0.702,
+        0.701
+      ],
+      "shared_blocks": 10
+    }
+  ],
+  "counts": {
+    "complete_seasons": 32,
+    "teams": 55,
+    "matches": 9792,
+    "goals": 27982,
+    "validated_teams": 576,
+    "points_exceptions": 18,
+    "simulation_rows": 20160,
+    "missing_attendance": 7220,
+    "elo_rows": 19584,
+    "predictions": 9792
+  },
+  "model_config": [
+    {
+      "league_shortcut": "bl1",
+      "k_factor": 8.0,
+      "home_bonus": 40.0,
+      "neutral_mean": 1.4611474219317357,
+      "baseline_home": 0.45824255628177196,
+      "baseline_draw": 0.2421931735657226,
+      "baseline_away": 0.2995642701525055,
+      "train_brier": 0.6047380933209896
+    },
+    {
+      "league_shortcut": "bl2",
+      "k_factor": 8.0,
+      "home_bonus": 40.0,
+      "neutral_mean": 1.3331517792302106,
+      "baseline_home": 0.4324618736383442,
+      "baseline_draw": 0.28540305010893247,
+      "baseline_away": 0.2821350762527233,
+      "train_brier": 0.6449818466667434
+    }
+  ],
+  "round24": [
+    {
+      "team_name": "FC Bayern München",
+      "expected_points": 90.0,
+      "p_title": 0.9999,
+      "p_top4": 1.0,
+      "p_relegation": 0.0
+    },
+    {
+      "team_name": "Borussia Dortmund",
+      "expected_points": 73.6,
+      "p_title": 0.0001,
+      "p_top4": 0.9966,
+      "p_relegation": 0.0
+    },
+    {
+      "team_name": "RB Leipzig",
+      "expected_points": 63.4,
+      "p_title": 0.0,
+      "p_top4": 0.6433,
+      "p_relegation": 0.0
+    },
+    {
+      "team_name": "Bayer 04 Leverkusen",
+      "expected_points": 62.9,
+      "p_title": 0.0,
+      "p_top4": 0.6401,
+      "p_relegation": 0.0
+    },
+    {
+      "team_name": "VfB Stuttgart",
+      "expected_points": 60.9,
+      "p_title": 0.0,
+      "p_top4": 0.3672,
+      "p_relegation": 0.0
+    },
+    {
+      "team_name": "TSG Hoffenheim",
+      "expected_points": 60.7,
+      "p_title": 0.0,
+      "p_top4": 0.3506,
+      "p_relegation": 0.0
+    },
+    {
+      "team_name": "Eintracht Frankfurt",
+      "expected_points": 50.2,
+      "p_title": 0.0,
+      "p_top4": 0.0022,
+      "p_relegation": 0.0
+    },
+    {
+      "team_name": "SC Freiburg",
+      "expected_points": 45.0,
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_relegation": 0.0004
+    },
+    {
+      "team_name": "1. FC Union Berlin",
+      "expected_points": 39.6,
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_relegation": 0.0264
+    },
+    {
+      "team_name": "FC Augsburg",
+      "expected_points": 38.9,
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_relegation": 0.0263
+    },
+    {
+      "team_name": "Hamburger SV",
+      "expected_points": 38.2,
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_relegation": 0.0461
+    },
+    {
+      "team_name": "1. FC Köln",
+      "expected_points": 36.2,
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_relegation": 0.1113
+    },
+    {
+      "team_name": "1. FSV Mainz 05",
+      "expected_points": 35.7,
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_relegation": 0.1487
+    },
+    {
+      "team_name": "Borussia Mönchengladbach",
+      "expected_points": 35.7,
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_relegation": 0.1562
+    },
+    {
+      "team_name": "FC St. Pauli",
+      "expected_points": 34.0,
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_relegation": 0.312
+    },
+    {
+      "team_name": "SV Werder Bremen",
+      "expected_points": 32.8,
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_relegation": 0.4385
+    },
+    {
+      "team_name": "VfL Wolfsburg",
+      "expected_points": 29.8,
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_relegation": 0.7358
+    },
+    {
+      "team_name": "1. FC Heidenheim 1846",
+      "expected_points": 21.4,
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_relegation": 0.9983
+    }
+  ],
+  "rank_deltas": [],
+  "quality": [
+    {
+      "rule_name": "18 clubs and 34 matches per club",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "API totals match reconstructed goals and games",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Attendance field is present",
+      "severity": "WARN",
+      "passed": false,
+      "failed_rows": 7220
+    },
+    {
+      "rule_name": "Complete seasons",
+      "severity": "WARN",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Complete seasons have 35 snapshots for every team",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Each title forecast sums to one",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Elo lies between 1000 and 2200",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Every finished match has a forecast",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Every finished match has two team ratings",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Exactly 306 matches in complete seasons",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Finished fixtures have full-time scores",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Finished fixtures have halftime scores",
+      "severity": "WARN",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Four top-four and three bottom-three places per draw",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Goal event count agrees with final score",
+      "severity": "WARN",
+      "passed": false,
+      "failed_rows": 367
+    },
+    {
+      "rule_name": "Goal event had usable cumulative score",
+      "severity": "WARN",
+      "passed": false,
+      "failed_rows": 1
+    },
+    {
+      "rule_name": "Goal-to-match referential integrity",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Home and away clubs differ",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Kickoff falls inside July-to-July season",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Nine fixtures per round in complete seasons",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Official and computed club coverage",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Points differences are documented and exact",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Scores are nonnegative",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    },
+    {
+      "rule_name": "Season coverage",
+      "severity": "ERROR",
+      "passed": true,
+      "failed_rows": 0
+    }
+  ],
+  "incremental": [
+    {
+      "pipeline_step": "publish_marts",
+      "rows_loaded": 0,
+      "watermark": "mode=incremental; source=cache"
+    },
+    {
+      "pipeline_step": "load_facts",
+      "rows_loaded": 0,
+      "watermark": "mode=incremental; source=cache"
+    },
+    {
+      "pipeline_step": "publish_marts",
+      "rows_loaded": 0,
+      "watermark": "mode=incremental; source=cache"
+    },
+    {
+      "pipeline_step": "load_facts",
+      "rows_loaded": 0,
+      "watermark": "mode=incremental; source=cache"
+    },
+    {
+      "pipeline_step": "publish_marts",
+      "rows_loaded": 49538,
+      "watermark": "mode=full; source=cache"
+    },
+    {
+      "pipeline_step": "load_facts",
+      "rows_loaded": 38745,
+      "watermark": "mode=full; source=cache"
+    }
+  ],
+  "queries": {
+    "Q01": {
+      "title": "Rebuilt final tables and champions",
+      "rows": 576,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 1,
+          "team_name": "Borussia Dortmund",
+          "played": 34,
+          "wins": 23,
+          "draws": 6,
+          "losses": 5,
+          "gf": 67,
+          "ga": 22,
+          "gd": 45,
+          "points": 75,
+          "champion": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 2,
+          "team_name": "Bayer 04 Leverkusen",
+          "played": 34,
+          "wins": 20,
+          "draws": 8,
+          "losses": 6,
+          "gf": 64,
+          "ga": 44,
+          "gd": 20,
+          "points": 68,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 3,
+          "team_name": "FC Bayern München",
+          "played": 34,
+          "wins": 19,
+          "draws": 8,
+          "losses": 7,
+          "gf": 81,
+          "ga": 40,
+          "gd": 41,
+          "points": 65,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 4,
+          "team_name": "Hannover 96",
+          "played": 34,
+          "wins": 19,
+          "draws": 3,
+          "losses": 12,
+          "gf": 49,
+          "ga": 45,
+          "gd": 4,
+          "points": 60,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 5,
+          "team_name": "1. FSV Mainz 05",
+          "played": 34,
+          "wins": 18,
+          "draws": 4,
+          "losses": 12,
+          "gf": 52,
+          "ga": 39,
+          "gd": 13,
+          "points": 58,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 6,
+          "team_name": "1. FC Nürnberg",
+          "played": 34,
+          "wins": 13,
+          "draws": 8,
+          "losses": 13,
+          "gf": 47,
+          "ga": 45,
+          "gd": 2,
+          "points": 47,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 7,
+          "team_name": "1. FC Kaiserslautern",
+          "played": 34,
+          "wins": 13,
+          "draws": 7,
+          "losses": 14,
+          "gf": 48,
+          "ga": 51,
+          "gd": -3,
+          "points": 46,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 8,
+          "team_name": "Hamburger SV",
+          "played": 34,
+          "wins": 12,
+          "draws": 9,
+          "losses": 13,
+          "gf": 46,
+          "ga": 52,
+          "gd": -6,
+          "points": 45,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 9,
+          "team_name": "SC Freiburg",
+          "played": 34,
+          "wins": 13,
+          "draws": 5,
+          "losses": 16,
+          "gf": 41,
+          "ga": 50,
+          "gd": -9,
+          "points": 44,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 10,
+          "team_name": "1. FC Köln",
+          "played": 34,
+          "wins": 13,
+          "draws": 5,
+          "losses": 16,
+          "gf": 47,
+          "ga": 62,
+          "gd": -15,
+          "points": 44,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 11,
+          "team_name": "TSG Hoffenheim",
+          "played": 34,
+          "wins": 11,
+          "draws": 10,
+          "losses": 13,
+          "gf": 50,
+          "ga": 50,
+          "gd": 0,
+          "points": 43,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 12,
+          "team_name": "VfB Stuttgart",
+          "played": 34,
+          "wins": 12,
+          "draws": 6,
+          "losses": 16,
+          "gf": 60,
+          "ga": 59,
+          "gd": 1,
+          "points": 42,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 13,
+          "team_name": "SV Werder Bremen",
+          "played": 34,
+          "wins": 10,
+          "draws": 11,
+          "losses": 13,
+          "gf": 47,
+          "ga": 61,
+          "gd": -14,
+          "points": 41,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 14,
+          "team_name": "FC Schalke 04",
+          "played": 34,
+          "wins": 11,
+          "draws": 7,
+          "losses": 16,
+          "gf": 38,
+          "ga": 44,
+          "gd": -6,
+          "points": 40,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 15,
+          "team_name": "VfL Wolfsburg",
+          "played": 34,
+          "wins": 9,
+          "draws": 11,
+          "losses": 14,
+          "gf": 43,
+          "ga": 48,
+          "gd": -5,
+          "points": 38,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 16,
+          "team_name": "Borussia Mönchengladbach",
+          "played": 34,
+          "wins": 10,
+          "draws": 6,
+          "losses": 18,
+          "gf": 48,
+          "ga": 65,
+          "gd": -17,
+          "points": 36,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 17,
+          "team_name": "Eintracht Frankfurt",
+          "played": 34,
+          "wins": 9,
+          "draws": 7,
+          "losses": 18,
+          "gf": 31,
+          "ga": 49,
+          "gd": -18,
+          "points": 34,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "table_rank": 18,
+          "team_name": "FC St. Pauli",
+          "played": 34,
+          "wins": 8,
+          "draws": 5,
+          "losses": 21,
+          "gf": 35,
+          "ga": 68,
+          "gd": -33,
+          "points": 29,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 1,
+          "team_name": "Borussia Dortmund",
+          "played": 34,
+          "wins": 25,
+          "draws": 6,
+          "losses": 3,
+          "gf": 80,
+          "ga": 25,
+          "gd": 55,
+          "points": 81,
+          "champion": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 2,
+          "team_name": "FC Bayern München",
+          "played": 34,
+          "wins": 23,
+          "draws": 4,
+          "losses": 7,
+          "gf": 77,
+          "ga": 22,
+          "gd": 55,
+          "points": 73,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 3,
+          "team_name": "FC Schalke 04",
+          "played": 34,
+          "wins": 20,
+          "draws": 4,
+          "losses": 10,
+          "gf": 74,
+          "ga": 44,
+          "gd": 30,
+          "points": 64,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 4,
+          "team_name": "Borussia Mönchengladbach",
+          "played": 34,
+          "wins": 17,
+          "draws": 9,
+          "losses": 8,
+          "gf": 49,
+          "ga": 24,
+          "gd": 25,
+          "points": 60,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 5,
+          "team_name": "Bayer 04 Leverkusen",
+          "played": 34,
+          "wins": 15,
+          "draws": 9,
+          "losses": 10,
+          "gf": 52,
+          "ga": 44,
+          "gd": 8,
+          "points": 54,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 6,
+          "team_name": "VfB Stuttgart",
+          "played": 34,
+          "wins": 15,
+          "draws": 8,
+          "losses": 11,
+          "gf": 63,
+          "ga": 46,
+          "gd": 17,
+          "points": 53,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 7,
+          "team_name": "Hannover 96",
+          "played": 34,
+          "wins": 12,
+          "draws": 12,
+          "losses": 10,
+          "gf": 41,
+          "ga": 45,
+          "gd": -4,
+          "points": 48,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 8,
+          "team_name": "VfL Wolfsburg",
+          "played": 34,
+          "wins": 13,
+          "draws": 5,
+          "losses": 16,
+          "gf": 47,
+          "ga": 60,
+          "gd": -13,
+          "points": 44,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 9,
+          "team_name": "SV Werder Bremen",
+          "played": 34,
+          "wins": 11,
+          "draws": 9,
+          "losses": 14,
+          "gf": 49,
+          "ga": 58,
+          "gd": -9,
+          "points": 42,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 10,
+          "team_name": "1. FC Nürnberg",
+          "played": 34,
+          "wins": 12,
+          "draws": 6,
+          "losses": 16,
+          "gf": 38,
+          "ga": 49,
+          "gd": -11,
+          "points": 42,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 11,
+          "team_name": "TSG 1899 Hoffenheim",
+          "played": 34,
+          "wins": 10,
+          "draws": 11,
+          "losses": 13,
+          "gf": 41,
+          "ga": 47,
+          "gd": -6,
+          "points": 41,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 12,
+          "team_name": "SC Freiburg",
+          "played": 34,
+          "wins": 10,
+          "draws": 10,
+          "losses": 14,
+          "gf": 45,
+          "ga": 61,
+          "gd": -16,
+          "points": 40,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 13,
+          "team_name": "1. FSV Mainz 05",
+          "played": 34,
+          "wins": 9,
+          "draws": 12,
+          "losses": 13,
+          "gf": 47,
+          "ga": 51,
+          "gd": -4,
+          "points": 39,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 14,
+          "team_name": "FC Augsburg",
+          "played": 34,
+          "wins": 8,
+          "draws": 14,
+          "losses": 12,
+          "gf": 36,
+          "ga": 49,
+          "gd": -13,
+          "points": 38,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 15,
+          "team_name": "Hamburger SV",
+          "played": 34,
+          "wins": 8,
+          "draws": 12,
+          "losses": 14,
+          "gf": 35,
+          "ga": 57,
+          "gd": -22,
+          "points": 36,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 16,
+          "team_name": "Hertha BSC",
+          "played": 34,
+          "wins": 7,
+          "draws": 10,
+          "losses": 17,
+          "gf": 38,
+          "ga": 64,
+          "gd": -26,
+          "points": 31,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 17,
+          "team_name": "1. FC Köln",
+          "played": 34,
+          "wins": 8,
+          "draws": 6,
+          "losses": 20,
+          "gf": 39,
+          "ga": 75,
+          "gd": -36,
+          "points": 30,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "table_rank": 18,
+          "team_name": "1. FC Kaiserslautern",
+          "played": 34,
+          "wins": 4,
+          "draws": 11,
+          "losses": 19,
+          "gf": 24,
+          "ga": 54,
+          "gd": -30,
+          "points": 23,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "table_rank": 1,
+          "team_name": "FC Bayern München",
+          "played": 34,
+          "wins": 29,
+          "draws": 4,
+          "losses": 1,
+          "gf": 98,
+          "ga": 18,
+          "gd": 80,
+          "points": 91,
+          "champion": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "table_rank": 2,
+          "team_name": "Borussia Dortmund",
+          "played": 34,
+          "wins": 19,
+          "draws": 9,
+          "losses": 6,
+          "gf": 81,
+          "ga": 42,
+          "gd": 39,
+          "points": 66,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "table_rank": 3,
+          "team_name": "Bayer 04 Leverkusen",
+          "played": 34,
+          "wins": 19,
+          "draws": 8,
+          "losses": 7,
+          "gf": 65,
+          "ga": 39,
+          "gd": 26,
+          "points": 65,
+          "champion": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "table_rank": 4,
+          "team_name": "FC Schalke 04",
+          "played": 34,
+          "wins": 16,
+          "draws": 7,
+          "losses": 11,
+          "gf": 58,
+          "ga": 50,
+          "gd": 8,
+          "points": 55,
+          "champion": false
+        }
+      ]
+    },
+    "Q02": {
+      "title": "Seasonal outcomes and the lowest home win rate by division",
+      "rows": 32,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matches": 306,
+          "home_win": "0.46078431372549019608",
+          "draw": "0.20588235294117647059",
+          "away_win": "0.33333333333333333333",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "matches": 306,
+          "home_win": "0.45424836601307189542",
+          "draw": "0.25816993464052287582",
+          "away_win": "0.28758169934640522876",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "matches": 306,
+          "home_win": "0.42483660130718954248",
+          "draw": "0.25490196078431372549",
+          "away_win": "0.32026143790849673203",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "matches": 306,
+          "home_win": "0.47385620915032679739",
+          "draw": "0.20915032679738562092",
+          "away_win": "0.31699346405228758170",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2014,
+          "matches": 306,
+          "home_win": "0.47385620915032679739",
+          "draw": "0.26797385620915032680",
+          "away_win": "0.25816993464052287582",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2015,
+          "matches": 306,
+          "home_win": "0.44117647058823529412",
+          "draw": "0.23202614379084967320",
+          "away_win": "0.32679738562091503268",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2016,
+          "matches": 306,
+          "home_win": "0.49019607843137254902",
+          "draw": "0.24183006535947712418",
+          "away_win": "0.26797385620915032680",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2017,
+          "matches": 306,
+          "home_win": "0.45424836601307189542",
+          "draw": "0.27124183006535947712",
+          "away_win": "0.27450980392156862745",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2018,
+          "matches": 306,
+          "home_win": "0.45098039215686274510",
+          "draw": "0.23856209150326797386",
+          "away_win": "0.31045751633986928105",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "matches": 306,
+          "home_win": "0.40196078431372549020",
+          "draw": "0.22222222222222222222",
+          "away_win": "0.37581699346405228758",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "matches": 306,
+          "home_win": "0.42156862745098039216",
+          "draw": "0.26470588235294117647",
+          "away_win": "0.31372549019607843137",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2021,
+          "matches": 306,
+          "home_win": "0.46732026143790849673",
+          "draw": "0.23856209150326797386",
+          "away_win": "0.29411764705882352941",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2022,
+          "matches": 306,
+          "home_win": "0.47385620915032679739",
+          "draw": "0.24509803921568627451",
+          "away_win": "0.28104575163398692810",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2023,
+          "matches": 306,
+          "home_win": "0.43790849673202614379",
+          "draw": "0.26470588235294117647",
+          "away_win": "0.29738562091503267974",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2024,
+          "matches": 306,
+          "home_win": "0.38562091503267973856",
+          "draw": "0.25163398692810457516",
+          "away_win": "0.36274509803921568627",
+          "lowest_home_win": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2025,
+          "matches": 306,
+          "home_win": "0.43790849673202614379",
+          "draw": "0.24509803921568627451",
+          "away_win": "0.31699346405228758170",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matches": 306,
+          "home_win": "0.49019607843137254902",
+          "draw": "0.22549019607843137255",
+          "away_win": "0.28431372549019607843",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2011,
+          "matches": 306,
+          "home_win": "0.45751633986928104575",
+          "draw": "0.29738562091503267974",
+          "away_win": "0.24509803921568627451",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2012,
+          "matches": 306,
+          "home_win": "0.42156862745098039216",
+          "draw": "0.29411764705882352941",
+          "away_win": "0.28431372549019607843",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2013,
+          "matches": 306,
+          "home_win": "0.41176470588235294118",
+          "draw": "0.28758169934640522876",
+          "away_win": "0.30065359477124183007",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2014,
+          "matches": 306,
+          "home_win": "0.41503267973856209150",
+          "draw": "0.31699346405228758170",
+          "away_win": "0.26797385620915032680",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2015,
+          "matches": 306,
+          "home_win": "0.41503267973856209150",
+          "draw": "0.28104575163398692810",
+          "away_win": "0.30392156862745098039",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2016,
+          "matches": 306,
+          "home_win": "0.44771241830065359477",
+          "draw": "0.28758169934640522876",
+          "away_win": "0.26470588235294117647",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2017,
+          "matches": 306,
+          "home_win": "0.41503267973856209150",
+          "draw": "0.29084967320261437908",
+          "away_win": "0.29411764705882352941",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2018,
+          "matches": 306,
+          "home_win": "0.41830065359477124183",
+          "draw": "0.28758169934640522876",
+          "away_win": "0.29411764705882352941",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2019,
+          "matches": 306,
+          "home_win": "0.41830065359477124183",
+          "draw": "0.32026143790849673203",
+          "away_win": "0.26143790849673202614",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2020,
+          "matches": 306,
+          "home_win": "0.45098039215686274510",
+          "draw": "0.23529411764705882353",
+          "away_win": "0.31372549019607843137",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2021,
+          "matches": 306,
+          "home_win": "0.38888888888888888889",
+          "draw": "0.28104575163398692810",
+          "away_win": "0.33006535947712418301",
+          "lowest_home_win": true
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2022,
+          "matches": 306,
+          "home_win": "0.46405228758169934641",
+          "draw": "0.23856209150326797386",
+          "away_win": "0.29738562091503267974",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2023,
+          "matches": 306,
+          "home_win": "0.45751633986928104575",
+          "draw": "0.23202614379084967320",
+          "away_win": "0.31045751633986928105",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2024,
+          "matches": 306,
+          "home_win": "0.40522875816993464052",
+          "draw": "0.28104575163398692810",
+          "away_win": "0.31372549019607843137",
+          "lowest_home_win": false
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2025,
+          "matches": 306,
+          "home_win": "0.46078431372549019608",
+          "draw": "0.24183006535947712418",
+          "away_win": "0.29738562091503267974",
+          "lowest_home_win": false
+        }
+      ]
+    },
+    "Q03": {
+      "title": "Pandemic comparison and the attendance proxy",
+      "rows": 13,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "sample": "All fixtures",
+          "matches": 306,
+          "home_win": "0.40196078431372549020"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "sample": "All fixtures",
+          "matches": 306,
+          "home_win": "0.42156862745098039216"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "sample": "Missing attendance",
+          "matches": 292,
+          "home_win": "0.40753424657534246575"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "sample": "Reported positive",
+          "matches": 11,
+          "home_win": "0.72727272727272727273"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "sample": "Reported zero",
+          "matches": 3,
+          "home_win": "0.66666666666666666667"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "sample": "Zero or missing proxy",
+          "matches": 295,
+          "home_win": "0.41016949152542372881"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2021,
+          "sample": "All fixtures",
+          "matches": 306,
+          "home_win": "0.46732026143790849673"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2019,
+          "sample": "All fixtures",
+          "matches": 306,
+          "home_win": "0.41830065359477124183"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2020,
+          "sample": "All fixtures",
+          "matches": 306,
+          "home_win": "0.45098039215686274510"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2020,
+          "sample": "Missing attendance",
+          "matches": 295,
+          "home_win": "0.44406779661016949153"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2020,
+          "sample": "Reported positive",
+          "matches": 11,
+          "home_win": "0.63636363636363636364"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2020,
+          "sample": "Zero or missing proxy",
+          "matches": 295,
+          "home_win": "0.44406779661016949153"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2021,
+          "sample": "All fixtures",
+          "matches": 306,
+          "home_win": "0.38888888888888888889"
+        }
+      ]
+    },
+    "Q04a": {
+      "title": "Goals per match",
+      "rows": 32,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matches": 306,
+          "goals_per_match": "2.9215686274509804"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "matches": 306,
+          "goals_per_match": "2.8594771241830065"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "matches": 306,
+          "goals_per_match": "2.9346405228758170"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "matches": 306,
+          "goals_per_match": "3.1601307189542484"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2014,
+          "matches": 306,
+          "goals_per_match": "2.7549019607843137"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2015,
+          "matches": 306,
+          "goals_per_match": "2.8300653594771242"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2016,
+          "matches": 306,
+          "goals_per_match": "2.8660130718954248"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2017,
+          "matches": 306,
+          "goals_per_match": "2.7941176470588235"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2018,
+          "matches": 306,
+          "goals_per_match": "3.1797385620915033"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "matches": 306,
+          "goals_per_match": "3.2091503267973856"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "matches": 306,
+          "goals_per_match": "3.0326797385620915"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2021,
+          "matches": 306,
+          "goals_per_match": "3.1176470588235294"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2022,
+          "matches": 306,
+          "goals_per_match": "3.1732026143790850"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2023,
+          "matches": 306,
+          "goals_per_match": "3.2189542483660131"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2024,
+          "matches": 306,
+          "goals_per_match": "3.1339869281045752"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2025,
+          "matches": 306,
+          "goals_per_match": "3.2352941176470588"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matches": 306,
+          "goals_per_match": "2.7287581699346405"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2011,
+          "matches": 306,
+          "goals_per_match": "2.7941176470588235"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2012,
+          "matches": 306,
+          "goals_per_match": "2.5816993464052288"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2013,
+          "matches": 306,
+          "goals_per_match": "2.5653594771241830"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2014,
+          "matches": 306,
+          "goals_per_match": "2.4901960784313725"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2015,
+          "matches": 306,
+          "goals_per_match": "2.6405228758169935"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2016,
+          "matches": 306,
+          "goals_per_match": "2.4869281045751634"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2017,
+          "matches": 306,
+          "goals_per_match": "2.7549019607843137"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2018,
+          "matches": 306,
+          "goals_per_match": "2.9542483660130719"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2019,
+          "matches": 306,
+          "goals_per_match": "2.8758169934640523"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2020,
+          "matches": 306,
+          "goals_per_match": "2.9640522875816993"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2021,
+          "matches": 306,
+          "goals_per_match": "2.9150326797385621"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2022,
+          "matches": 306,
+          "goals_per_match": "2.9444444444444444"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2023,
+          "matches": 306,
+          "goals_per_match": "3.0947712418300654"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2024,
+          "matches": 306,
+          "goals_per_match": "3.0130718954248366"
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2025,
+          "matches": 306,
+          "goals_per_match": "2.9313725490196078"
+        }
+      ]
+    },
+    "Q04b": {
+      "title": "Goal events by 15-minute bucket",
+      "rows": 219,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "bucket": "01–15",
+          "goals": 95
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "bucket": "16–30",
+          "goals": 121
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "bucket": "31–45+",
+          "goals": 139
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "bucket": "46–60",
+          "goals": 140
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "bucket": "61–75",
+          "goals": 148
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "bucket": "76–90+",
+          "goals": 193
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "bucket": "01–15",
+          "goals": 117
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "bucket": "16–30",
+          "goals": 144
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "bucket": "31–45+",
+          "goals": 131
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "bucket": "46–60",
+          "goals": 146
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "bucket": "61–75",
+          "goals": 164
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "bucket": "76–90+",
+          "goals": 173
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "bucket": "01–15",
+          "goals": 124
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "bucket": "16–30",
+          "goals": 137
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "bucket": "31–45+",
+          "goals": 148
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "bucket": "46–60",
+          "goals": 155
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "bucket": "61–75",
+          "goals": 162
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "bucket": "76–90+",
+          "goals": 172
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "bucket": "01–15",
+          "goals": 124
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "bucket": "16–30",
+          "goals": 152
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "bucket": "31–45+",
+          "goals": 161
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "bucket": "46–60",
+          "goals": 167
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "bucket": "61–75",
+          "goals": 162
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "bucket": "76–90+",
+          "goals": 201
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "bucket": "Unknown",
+          "goals": 6
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2014,
+          "bucket": "01–15",
+          "goals": 97
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2014,
+          "bucket": "16–30",
+          "goals": 121
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2014,
+          "bucket": "31–45+",
+          "goals": 136
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2014,
+          "bucket": "46–60",
+          "goals": 137
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2014,
+          "bucket": "61–75",
+          "goals": 130
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2014,
+          "bucket": "76–90+",
+          "goals": 195
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2014,
+          "bucket": "Unknown",
+          "goals": 29
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2015,
+          "bucket": "01–15",
+          "goals": 103
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2015,
+          "bucket": "16–30",
+          "goals": 127
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2015,
+          "bucket": "31–45+",
+          "goals": 148
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2015,
+          "bucket": "46–60",
+          "goals": 144
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2015,
+          "bucket": "61–75",
+          "goals": 154
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2015,
+          "bucket": "76–90+",
+          "goals": 191
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2015,
+          "bucket": "Unknown",
+          "goals": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2016,
+          "bucket": "01–15",
+          "goals": 119
+        }
+      ]
+    },
+    "Q05a": {
+      "title": "Trailed at halftime and won",
+      "rows": 464,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 1,
+          "match_id": 10004,
+          "kickoff_utc": "2010-08-21 13:30:00+00:00",
+          "comeback_winner": "1. FC Kaiserslautern",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 3,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 2,
+          "match_id": 10011,
+          "kickoff_utc": "2010-08-28 13:30:00+00:00",
+          "comeback_winner": "1. FSV Mainz 05",
+          "ht_gf": 1,
+          "ht_ga": 3,
+          "gf": 4,
+          "ga": 3
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 2,
+          "match_id": 10012,
+          "kickoff_utc": "2010-08-28 13:30:00+00:00",
+          "comeback_winner": "Hamburger SV",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 3,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 3,
+          "match_id": 10411,
+          "kickoff_utc": "2010-09-11 11:00:00+00:00",
+          "comeback_winner": "MSV Duisburg",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 3,
+          "match_id": 10023,
+          "kickoff_utc": "2010-09-11 13:30:00+00:00",
+          "comeback_winner": "SC Freiburg",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 3,
+          "match_id": 10019,
+          "kickoff_utc": "2010-09-12 13:30:00+00:00",
+          "comeback_winner": "1. FSV Mainz 05",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 4,
+          "match_id": 10418,
+          "kickoff_utc": "2010-09-19 11:30:00+00:00",
+          "comeback_winner": "TSV 1860 München",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 5,
+          "match_id": 10038,
+          "kickoff_utc": "2010-09-21 18:00:00+00:00",
+          "comeback_winner": "FC Bayern München",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 5,
+          "match_id": 10039,
+          "kickoff_utc": "2010-09-22 18:00:00+00:00",
+          "comeback_winner": "FC St. Pauli",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 7,
+          "match_id": 10055,
+          "kickoff_utc": "2010-10-02 13:30:00+00:00",
+          "comeback_winner": "Hamburger SV",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 7,
+          "match_id": 10451,
+          "kickoff_utc": "2010-10-03 11:30:00+00:00",
+          "comeback_winner": "FSV Frankfurt",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 8,
+          "match_id": 10064,
+          "kickoff_utc": "2010-10-16 16:30:00+00:00",
+          "comeback_winner": "Bayer 04 Leverkusen",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 8,
+          "match_id": 10066,
+          "kickoff_utc": "2010-10-17 15:30:00+00:00",
+          "comeback_winner": "TSG Hoffenheim",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 9,
+          "match_id": 10464,
+          "kickoff_utc": "2010-10-22 16:00:00+00:00",
+          "comeback_winner": "FC Augsburg",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 10,
+          "match_id": 10474,
+          "kickoff_utc": "2010-10-31 12:30:00+00:00",
+          "comeback_winner": "Energie Cottbus",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 11,
+          "match_id": 10486,
+          "kickoff_utc": "2010-11-05 17:00:00+00:00",
+          "comeback_winner": "Energie Cottbus",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 13,
+          "match_id": 10111,
+          "kickoff_utc": "2010-11-20 14:30:00+00:00",
+          "comeback_winner": "Borussia Dortmund",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 15,
+          "match_id": 10129,
+          "kickoff_utc": "2010-12-04 14:30:00+00:00",
+          "comeback_winner": "Hannover 96",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 16,
+          "match_id": 10529,
+          "kickoff_utc": "2010-12-12 12:30:00+00:00",
+          "comeback_winner": "VfL Bochum",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 17,
+          "match_id": 10541,
+          "kickoff_utc": "2010-12-19 12:30:00+00:00",
+          "comeback_winner": "VfL Osnabrück",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 17,
+          "match_id": 10539,
+          "kickoff_utc": "2010-12-20 19:15:00+00:00",
+          "comeback_winner": "1. FC Union Berlin",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 3,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 21,
+          "match_id": 10183,
+          "kickoff_utc": "2011-02-05 14:30:00+00:00",
+          "comeback_winner": "1. FC Köln",
+          "ht_gf": 0,
+          "ht_ga": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 21,
+          "match_id": 10182,
+          "kickoff_utc": "2011-02-05 17:30:00+00:00",
+          "comeback_winner": "VfB Stuttgart",
+          "ht_gf": 0,
+          "ht_ga": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 22,
+          "match_id": 10580,
+          "kickoff_utc": "2011-02-13 12:30:00+00:00",
+          "comeback_winner": "Hertha BSC",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 6,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 25,
+          "match_id": 10217,
+          "kickoff_utc": "2011-03-06 16:30:00+00:00",
+          "comeback_winner": "1. FSV Mainz 05",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 4,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 25,
+          "match_id": 10611,
+          "kickoff_utc": "2011-03-07 19:15:00+00:00",
+          "comeback_winner": "FC Augsburg",
+          "ht_gf": 1,
+          "ht_ga": 2,
+          "gf": 5,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 29,
+          "match_id": 10256,
+          "kickoff_utc": "2011-04-09 13:30:00+00:00",
+          "comeback_winner": "SC Freiburg",
+          "ht_gf": 1,
+          "ht_ga": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 29,
+          "match_id": 10252,
+          "kickoff_utc": "2011-04-09 16:30:00+00:00",
+          "comeback_winner": "1. FC Kaiserslautern",
+          "ht_gf": 1,
+          "ht_ga": 2,
+          "gf": 4,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 30,
+          "match_id": 10656,
+          "kickoff_utc": "2011-04-15 16:00:00+00:00",
+          "comeback_winner": "FSV Frankfurt",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 31,
+          "match_id": 10276,
+          "kickoff_utc": "2011-04-23 13:30:00+00:00",
+          "comeback_winner": "SV Werder Bremen",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 3,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 32,
+          "match_id": 10282,
+          "kickoff_utc": "2011-04-30 13:30:00+00:00",
+          "comeback_winner": "VfB Stuttgart",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 34,
+          "match_id": 10298,
+          "kickoff_utc": "2011-05-14 13:30:00+00:00",
+          "comeback_winner": "1. FSV Mainz 05",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2011,
+          "matchday": 1,
+          "match_id": 14321,
+          "kickoff_utc": "2011-07-15 16:00:00+00:00",
+          "comeback_winner": "Energie Cottbus",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2011,
+          "matchday": 1,
+          "match_id": 14317,
+          "kickoff_utc": "2011-07-15 18:30:00+00:00",
+          "comeback_winner": "Eintracht Frankfurt",
+          "ht_gf": 0,
+          "ht_ga": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "matchday": 3,
+          "match_id": 14030,
+          "kickoff_utc": "2011-08-21 13:30:00+00:00",
+          "comeback_winner": "FC Schalke 04",
+          "ht_gf": 0,
+          "ht_ga": 2,
+          "gf": 4,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2011,
+          "matchday": 7,
+          "match_id": 14370,
+          "kickoff_utc": "2011-09-11 11:30:00+00:00",
+          "comeback_winner": "FC St. Pauli",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 4,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2011,
+          "matchday": 9,
+          "match_id": 14397,
+          "kickoff_utc": "2011-09-23 16:00:00+00:00",
+          "comeback_winner": "Erzgebirge Aue",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "matchday": 7,
+          "match_id": 14066,
+          "kickoff_utc": "2011-09-23 18:40:00+00:00",
+          "comeback_winner": "Hamburger SV",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "matchday": 7,
+          "match_id": 14065,
+          "kickoff_utc": "2011-09-24 13:30:00+00:00",
+          "comeback_winner": "Borussia Dortmund",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 2,
+          "ga": 1
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2011,
+          "matchday": 10,
+          "match_id": 14399,
+          "kickoff_utc": "2011-09-30 16:00:00+00:00",
+          "comeback_winner": "FSV Frankfurt",
+          "ht_gf": 0,
+          "ht_ga": 1,
+          "gf": 3,
+          "ga": 1
+        }
+      ]
+    },
+    "Q05b": {
+      "title": "Half-time lead conversion",
+      "rows": 4,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "is_home": false,
+          "halftime_leads": 1269,
+          "converted": 902,
+          "win_probability": "0.71079590228526398739"
+        },
+        {
+          "league_shortcut": "bl1",
+          "is_home": true,
+          "halftime_leads": 1733,
+          "converted": 1364,
+          "win_probability": "0.78707443739180611656"
+        },
+        {
+          "league_shortcut": "bl2",
+          "is_home": false,
+          "halftime_leads": 1183,
+          "converted": 777,
+          "win_probability": "0.65680473372781065089"
+        },
+        {
+          "league_shortcut": "bl2",
+          "is_home": true,
+          "halftime_leads": 1559,
+          "converted": 1190,
+          "win_probability": "0.76330981398332264272"
+        }
+      ]
+    },
+    "Q06": {
+      "title": "Winners who overcame a deficit of at least two goals",
+      "rows": 101,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 2,
+          "match_id": 10011,
+          "winner": "1. FSV Mainz 05",
+          "opponent": "VfL Wolfsburg",
+          "deficit": 3,
+          "gf": 4,
+          "ga": 3
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2017,
+          "matchday": 15,
+          "match_id": 45565,
+          "winner": "SC Freiburg",
+          "opponent": "1. FC Köln",
+          "deficit": 3,
+          "gf": 4,
+          "ga": 3
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2017,
+          "matchday": 24,
+          "match_id": 45961,
+          "winner": "Jahn Regensburg",
+          "opponent": "Fortuna Düsseldorf",
+          "deficit": 3,
+          "gf": 4,
+          "ga": 3
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2023,
+          "matchday": 10,
+          "match_id": 67019,
+          "winner": "Fortuna Düsseldorf",
+          "opponent": "1. FC Kaiserslautern",
+          "deficit": 3,
+          "gf": 4,
+          "ga": 3
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2024,
+          "matchday": 6,
+          "match_id": 72171,
+          "winner": "SV Darmstadt 98",
+          "opponent": "FC Schalke 04",
+          "deficit": 3,
+          "gf": 5,
+          "ga": 3
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2024,
+          "matchday": 5,
+          "match_id": 72253,
+          "winner": "SV Werder Bremen",
+          "opponent": "TSG Hoffenheim",
+          "deficit": 3,
+          "gf": 4,
+          "ga": 3
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2025,
+          "matchday": 31,
+          "match_id": 77528,
+          "winner": "FC Bayern München",
+          "opponent": "1. FSV Mainz 05",
+          "deficit": 3,
+          "gf": 4,
+          "ga": 3
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 8,
+          "match_id": 10064,
+          "winner": "Bayer 04 Leverkusen",
+          "opponent": "VfL Wolfsburg",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 21,
+          "match_id": 10183,
+          "winner": "1. FC Köln",
+          "opponent": "FC Bayern München",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 21,
+          "match_id": 10182,
+          "winner": "VfB Stuttgart",
+          "opponent": "Borussia Mönchengladbach",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2011,
+          "matchday": 1,
+          "match_id": 14317,
+          "winner": "Eintracht Frankfurt",
+          "opponent": "SpVgg Greuther Fürth",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "matchday": 3,
+          "match_id": 14030,
+          "winner": "FC Schalke 04",
+          "opponent": "1. FSV Mainz 05",
+          "deficit": 2,
+          "gf": 4,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2011,
+          "matchday": 7,
+          "match_id": 14370,
+          "winner": "FC St. Pauli",
+          "opponent": "TSV 1860 München",
+          "deficit": 2,
+          "gf": 4,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2011,
+          "matchday": 10,
+          "match_id": 14400,
+          "winner": "VfL Bochum",
+          "opponent": "FC Ingolstadt 04",
+          "deficit": 2,
+          "gf": 5,
+          "ga": 3
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "matchday": 12,
+          "match_id": 14109,
+          "winner": "SV Werder Bremen",
+          "opponent": "1. FC Köln",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "matchday": 34,
+          "match_id": 14314,
+          "winner": "VfB Stuttgart",
+          "opponent": "VfL Wolfsburg",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2012,
+          "matchday": 10,
+          "match_id": 19469,
+          "winner": "1. FC Köln",
+          "opponent": "Jahn Regensburg",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2012,
+          "matchday": 11,
+          "match_id": 19471,
+          "winner": "FC St. Pauli",
+          "opponent": "Dynamo Dresden",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "matchday": 9,
+          "match_id": 19778,
+          "winner": "Borussia Mönchengladbach",
+          "opponent": "Hannover 96",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "matchday": 11,
+          "match_id": 19795,
+          "winner": "Hannover 96",
+          "opponent": "VfB Stuttgart",
+          "deficit": 2,
+          "gf": 4,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2012,
+          "matchday": 19,
+          "match_id": 19563,
+          "winner": "MSV Duisburg",
+          "opponent": "Jahn Regensburg",
+          "deficit": 2,
+          "gf": 4,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2012,
+          "matchday": 28,
+          "match_id": 19643,
+          "winner": "Dynamo Dresden",
+          "opponent": "FC St. Pauli",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "matchday": 34,
+          "match_id": 20243,
+          "winner": "FC Bayern München",
+          "opponent": "Borussia Mönchengladbach",
+          "deficit": 2,
+          "gf": 4,
+          "ga": 3
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2013,
+          "matchday": 6,
+          "match_id": 24194,
+          "winner": "1. FC Union Berlin",
+          "opponent": "FC St. Pauli",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2013,
+          "matchday": 6,
+          "match_id": 24195,
+          "winner": "VfL Bochum",
+          "opponent": "SC Paderborn 07",
+          "deficit": 2,
+          "gf": 4,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "matchday": 25,
+          "match_id": 24084,
+          "winner": "1. FSV Mainz 05",
+          "opponent": "TSG 1899 Hoffenheim",
+          "deficit": 2,
+          "gf": 4,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "matchday": 28,
+          "match_id": 24112,
+          "winner": "Borussia Dortmund",
+          "opponent": "VfB Stuttgart",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2014,
+          "matchday": 1,
+          "match_id": 27834,
+          "winner": "1. FC Kaiserslautern",
+          "opponent": "TSV 1860 München",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2015,
+          "matchday": 12,
+          "match_id": 34011,
+          "winner": "FSV Frankfurt",
+          "opponent": "VfL Bochum",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2015,
+          "matchday": 10,
+          "match_id": 33345,
+          "winner": "Bayer 04 Leverkusen",
+          "opponent": "VfB Stuttgart",
+          "deficit": 2,
+          "gf": 4,
+          "ga": 3
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2015,
+          "matchday": 16,
+          "match_id": 34049,
+          "winner": "1. FC Kaiserslautern",
+          "opponent": "SpVgg Greuther Fürth",
+          "deficit": 2,
+          "gf": 4,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2015,
+          "matchday": 30,
+          "match_id": 33725,
+          "winner": "1. FC Köln",
+          "opponent": "1. FSV Mainz 05",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2015,
+          "matchday": 31,
+          "match_id": 34178,
+          "winner": "1. FC Nürnberg",
+          "opponent": "1. FC Union Berlin",
+          "deficit": 2,
+          "gf": 6,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2015,
+          "matchday": 31,
+          "match_id": 33747,
+          "winner": "Bayer 04 Leverkusen",
+          "opponent": "FC Schalke 04",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2016,
+          "matchday": 11,
+          "match_id": 40310,
+          "winner": "Dynamo Dresden",
+          "opponent": "Eintracht Braunschweig",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2016,
+          "matchday": 18,
+          "match_id": 39804,
+          "winner": "Borussia Mönchengladbach",
+          "opponent": "Bayer 04 Leverkusen",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2016,
+          "matchday": 31,
+          "match_id": 40722,
+          "winner": "VfL Bochum",
+          "opponent": "Dynamo Dresden",
+          "deficit": 2,
+          "gf": 4,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2016,
+          "matchday": 31,
+          "match_id": 40723,
+          "winner": "VfB Stuttgart",
+          "opponent": "1. FC Nürnberg",
+          "deficit": 2,
+          "gf": 3,
+          "ga": 2
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2016,
+          "matchday": 33,
+          "match_id": 39943,
+          "winner": "FC Bayern München",
+          "opponent": "RB Leipzig",
+          "deficit": 2,
+          "gf": 5,
+          "ga": 4
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2016,
+          "matchday": 33,
+          "match_id": 39944,
+          "winner": "1. FSV Mainz 05",
+          "opponent": "Eintracht Frankfurt",
+          "deficit": 2,
+          "gf": 4,
+          "ga": 2
+        }
+      ]
+    },
+    "Q07": {
+      "title": "Late goals that changed the live result",
+      "rows": 1129,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 1,
+          "match_id": 9998,
+          "goal_id": 3185,
+          "minute": 91,
+          "scorer_name": "Bastian Schweinsteiger",
+          "prior_home": 1,
+          "prior_away": 1,
+          "score_home_after": 2,
+          "score_away_after": 1,
+          "outcome_before": 0.0,
+          "outcome_after": 1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 1,
+          "match_id": 10392,
+          "goal_id": 3203,
+          "minute": 90,
+          "scorer_name": "Hensel",
+          "prior_home": 0,
+          "prior_away": 0,
+          "score_home_after": 0,
+          "score_away_after": 1,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 1,
+          "match_id": 10005,
+          "goal_id": 3254,
+          "minute": 89,
+          "scorer_name": "Sukuta-Pasu",
+          "prior_home": 1,
+          "prior_away": 1,
+          "score_home_after": 1,
+          "score_away_after": 2,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 2,
+          "match_id": 10015,
+          "goal_id": 3405,
+          "minute": 87,
+          "scorer_name": "Vorsah",
+          "prior_home": 0,
+          "prior_away": 0,
+          "score_home_after": 0,
+          "score_away_after": 1,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 3,
+          "match_id": 10024,
+          "goal_id": 3485,
+          "minute": 90,
+          "scorer_name": "Helmes",
+          "prior_home": 2,
+          "prior_away": 1,
+          "score_home_after": 2,
+          "score_away_after": 2,
+          "outcome_before": 1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 4,
+          "match_id": 10031,
+          "goal_id": 3547,
+          "minute": 89,
+          "scorer_name": "Rosenthal",
+          "prior_home": 0,
+          "prior_away": 0,
+          "score_home_after": 0,
+          "score_away_after": 1,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 4,
+          "match_id": 10033,
+          "goal_id": 3558,
+          "minute": 88,
+          "scorer_name": "Petric",
+          "prior_home": 1,
+          "prior_away": 0,
+          "score_home_after": 1,
+          "score_away_after": 1,
+          "outcome_before": 1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 5,
+          "match_id": 10038,
+          "goal_id": 3572,
+          "minute": 90,
+          "scorer_name": "van Buyten",
+          "prior_home": 1,
+          "prior_away": 1,
+          "score_home_after": 1,
+          "score_away_after": 2,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 5,
+          "match_id": 10034,
+          "goal_id": 3668,
+          "minute": 90,
+          "scorer_name": "Vidal",
+          "prior_home": 1,
+          "prior_away": 1,
+          "score_home_after": 2,
+          "score_away_after": 1,
+          "outcome_before": 0.0,
+          "outcome_after": 1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 5,
+          "match_id": 10040,
+          "goal_id": 3669,
+          "minute": 87,
+          "scorer_name": "Huntelaar",
+          "prior_home": 1,
+          "prior_away": 1,
+          "score_home_after": 1,
+          "score_away_after": 2,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 5,
+          "match_id": 10042,
+          "goal_id": 3671,
+          "minute": 90,
+          "scorer_name": "Pinola",
+          "prior_home": 1,
+          "prior_away": 1,
+          "score_home_after": 2,
+          "score_away_after": 1,
+          "outcome_before": 0.0,
+          "outcome_after": 1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 6,
+          "match_id": 10437,
+          "goal_id": 3656,
+          "minute": 87,
+          "scorer_name": "Paulus",
+          "prior_home": 0,
+          "prior_away": 0,
+          "score_home_after": 0,
+          "score_away_after": 1,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 6,
+          "match_id": 10044,
+          "goal_id": 3629,
+          "minute": 87,
+          "scorer_name": "Raul",
+          "prior_home": 1,
+          "prior_away": 2,
+          "score_home_after": 2,
+          "score_away_after": 2,
+          "outcome_before": -1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 8,
+          "match_id": 10067,
+          "goal_id": 3822,
+          "minute": 90,
+          "scorer_name": "Sahin",
+          "prior_home": 1,
+          "prior_away": 1,
+          "score_home_after": 1,
+          "score_away_after": 2,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 8,
+          "match_id": 10462,
+          "goal_id": 3825,
+          "minute": 88,
+          "scorer_name": "Ramos",
+          "prior_home": 0,
+          "prior_away": 0,
+          "score_home_after": 0,
+          "score_away_after": 1,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 8,
+          "match_id": 10065,
+          "goal_id": 3841,
+          "minute": 89,
+          "scorer_name": "R. Guerreiro",
+          "prior_home": 0,
+          "prior_away": 0,
+          "score_home_after": 0,
+          "score_away_after": 1,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 9,
+          "match_id": 10071,
+          "goal_id": 3885,
+          "minute": 90,
+          "scorer_name": "Da Silva",
+          "prior_home": 0,
+          "prior_away": 1,
+          "score_home_after": 1,
+          "score_away_after": 1,
+          "outcome_before": -1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 12,
+          "match_id": 10495,
+          "goal_id": 4036,
+          "minute": 86,
+          "scorer_name": "B. Auer",
+          "prior_home": 1,
+          "prior_away": 2,
+          "score_home_after": 2,
+          "score_away_after": 2,
+          "outcome_before": -1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 12,
+          "match_id": 10102,
+          "goal_id": 4022,
+          "minute": 90,
+          "scorer_name": "Cissé",
+          "prior_home": 0,
+          "prior_away": 0,
+          "score_home_after": 0,
+          "score_away_after": 1,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 13,
+          "match_id": 10110,
+          "goal_id": 4060,
+          "minute": 89,
+          "scorer_name": "Allagui",
+          "prior_home": 2,
+          "prior_away": 2,
+          "score_home_after": 2,
+          "score_away_after": 3,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 13,
+          "match_id": 10112,
+          "goal_id": 4061,
+          "minute": 89,
+          "scorer_name": "Hanke",
+          "prior_home": 2,
+          "prior_away": 2,
+          "score_home_after": 3,
+          "score_away_after": 2,
+          "outcome_before": 0.0,
+          "outcome_after": 1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 14,
+          "match_id": 10120,
+          "goal_id": 4108,
+          "minute": 90,
+          "scorer_name": "Sigurdsson",
+          "prior_home": 1,
+          "prior_away": 2,
+          "score_home_after": 2,
+          "score_away_after": 2,
+          "outcome_before": -1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 16,
+          "match_id": 10137,
+          "goal_id": 4173,
+          "minute": 87,
+          "scorer_name": "Eigler",
+          "prior_home": 1,
+          "prior_away": 0,
+          "score_home_after": 1,
+          "score_away_after": 1,
+          "outcome_before": 1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 17,
+          "match_id": 10146,
+          "goal_id": 4226,
+          "minute": 90,
+          "scorer_name": "Dzeko",
+          "prior_home": 1,
+          "prior_away": 2,
+          "score_home_after": 2,
+          "score_away_after": 2,
+          "outcome_before": -1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 17,
+          "match_id": 10147,
+          "goal_id": 4225,
+          "minute": 87,
+          "scorer_name": "Gekas",
+          "prior_home": 0,
+          "prior_away": 0,
+          "score_home_after": 1,
+          "score_away_after": 0,
+          "outcome_before": 0.0,
+          "outcome_after": 1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 18,
+          "match_id": 10152,
+          "goal_id": 4283,
+          "minute": 87,
+          "scorer_name": "Vukevic",
+          "prior_home": 1,
+          "prior_away": 0,
+          "score_home_after": 1,
+          "score_away_after": 1,
+          "outcome_before": 1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": false
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 18,
+          "match_id": 10152,
+          "goal_id": 4285,
+          "minute": 92,
+          "scorer_name": "Frings",
+          "prior_home": 1,
+          "prior_away": 1,
+          "score_home_after": 2,
+          "score_away_after": 1,
+          "outcome_before": 0.0,
+          "outcome_after": 1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 18,
+          "match_id": 10155,
+          "goal_id": 4284,
+          "minute": 86,
+          "scorer_name": "Riether",
+          "prior_home": 0,
+          "prior_away": 1,
+          "score_home_after": 1,
+          "score_away_after": 1,
+          "outcome_before": -1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 19,
+          "match_id": 10554,
+          "goal_id": 4314,
+          "minute": 86,
+          "scorer_name": "Sahan",
+          "prior_home": 1,
+          "prior_away": 0,
+          "score_home_after": 1,
+          "score_away_after": 1,
+          "outcome_before": 1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 19,
+          "match_id": 10164,
+          "goal_id": 4345,
+          "minute": 90,
+          "scorer_name": "Alaba",
+          "prior_home": 1,
+          "prior_away": 2,
+          "score_home_after": 2,
+          "score_away_after": 2,
+          "outcome_before": -1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 20,
+          "match_id": 10570,
+          "goal_id": 4363,
+          "minute": 90,
+          "scorer_name": "Schmidt",
+          "prior_home": 0,
+          "prior_away": 0,
+          "score_home_after": 0,
+          "score_away_after": 1,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 20,
+          "match_id": 10564,
+          "goal_id": 4375,
+          "minute": 86,
+          "scorer_name": "Schäffler",
+          "prior_home": 1,
+          "prior_away": 0,
+          "score_home_after": 1,
+          "score_away_after": 1,
+          "outcome_before": 1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 21,
+          "match_id": 10180,
+          "goal_id": 4420,
+          "minute": 90,
+          "scorer_name": "Pizarro",
+          "prior_home": 1,
+          "prior_away": 0,
+          "score_home_after": 1,
+          "score_away_after": 1,
+          "outcome_before": 1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 21,
+          "match_id": 10182,
+          "goal_id": 4425,
+          "minute": 87,
+          "scorer_name": "Timo Gebhart",
+          "prior_home": 2,
+          "prior_away": 2,
+          "score_home_after": 2,
+          "score_away_after": 3,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 22,
+          "match_id": 10194,
+          "goal_id": 4488,
+          "minute": 90,
+          "scorer_name": "Jan Movarek",
+          "prior_home": 0,
+          "prior_away": 1,
+          "score_home_after": 1,
+          "score_away_after": 1,
+          "outcome_before": -1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 22,
+          "match_id": 10583,
+          "goal_id": 4494,
+          "minute": 89,
+          "scorer_name": "Appiah",
+          "prior_home": 1,
+          "prior_away": 2,
+          "score_home_after": 2,
+          "score_away_after": 2,
+          "outcome_before": -1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 24,
+          "match_id": 10602,
+          "goal_id": 4564,
+          "minute": 88,
+          "scorer_name": "Volland",
+          "prior_home": 0,
+          "prior_away": 0,
+          "score_home_after": 0,
+          "score_away_after": 1,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 24,
+          "match_id": 10603,
+          "goal_id": 4567,
+          "minute": 92,
+          "scorer_name": "Petersen",
+          "prior_home": 1,
+          "prior_away": 1,
+          "score_home_after": 2,
+          "score_away_after": 1,
+          "outcome_before": 0.0,
+          "outcome_after": 1.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "matchday": 24,
+          "match_id": 10600,
+          "goal_id": 4574,
+          "minute": 88,
+          "scorer_name": "Klotz",
+          "prior_home": 1,
+          "prior_away": 0,
+          "score_home_after": 1,
+          "score_away_after": 1,
+          "outcome_before": 1.0,
+          "outcome_after": 0.0,
+          "matched_final_outcome": true
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "matchday": 24,
+          "match_id": 10210,
+          "goal_id": 4583,
+          "minute": 86,
+          "scorer_name": "Soto",
+          "prior_home": 1,
+          "prior_away": 1,
+          "score_home_after": 1,
+          "score_away_after": 2,
+          "outcome_before": 0.0,
+          "outcome_after": -1.0,
+          "matched_final_outcome": true
+        }
+      ]
+    },
+    "Q08": {
+      "title": "Top scorers and their penalty share",
+      "rows": 320,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "scorer_rank": 1,
+          "scorer_id": 228,
+          "scorer": "Gomez",
+          "goals": 26,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "scorer_rank": 2,
+          "scorer_id": 786,
+          "scorer": "Gekas",
+          "goals": 15,
+          "penalties": 3,
+          "penalty_share": "0.20000000000000000000"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "scorer_rank": 3,
+          "scorer_id": 939,
+          "scorer": "Novakovic",
+          "goals": 15,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "scorer_rank": 4,
+          "scorer_id": 1090,
+          "scorer": "Cissé",
+          "goals": 15,
+          "penalties": 1,
+          "penalty_share": "0.06666666666666666667"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "scorer_rank": 5,
+          "scorer_id": 656,
+          "scorer": "Schürrle",
+          "goals": 14,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "scorer_rank": 6,
+          "scorer_id": 98,
+          "scorer": "Podolski",
+          "goals": 13,
+          "penalties": 1,
+          "penalty_share": "0.07692307692307692308"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "scorer_rank": 7,
+          "scorer_id": 1343,
+          "scorer": "Lakic",
+          "goals": 13,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "scorer_rank": 8,
+          "scorer_id": 1490,
+          "scorer": "Raul",
+          "goals": 12,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "scorer_rank": 9,
+          "scorer_id": 84,
+          "scorer": "Barrios",
+          "goals": 11,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "scorer_rank": 10,
+          "scorer_id": 654,
+          "scorer": "Ya Konan",
+          "goals": 11,
+          "penalties": 1,
+          "penalty_share": "0.09090909090909090909"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "scorer_rank": 1,
+          "scorer_id": 1207,
+          "scorer": "Huntelaar",
+          "goals": 29,
+          "penalties": 4,
+          "penalty_share": "0.13793103448275862069"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "scorer_rank": 2,
+          "scorer_id": 228,
+          "scorer": "Gomez",
+          "goals": 26,
+          "penalties": 3,
+          "penalty_share": "0.11538461538461538462"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "scorer_rank": 3,
+          "scorer_id": 1478,
+          "scorer": "Robert Lewandowski",
+          "goals": 22,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "scorer_rank": 4,
+          "scorer_id": 309,
+          "scorer": "Pizarro",
+          "goals": 18,
+          "penalties": 1,
+          "penalty_share": "0.05555555555555555556"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "scorer_rank": 5,
+          "scorer_id": 98,
+          "scorer": "Podolski",
+          "goals": 17,
+          "penalties": 1,
+          "penalty_share": "0.05882352941176470588"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "scorer_rank": 6,
+          "scorer_id": 114,
+          "scorer": "Kießling",
+          "goals": 16,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "scorer_rank": 7,
+          "scorer_id": 860,
+          "scorer": "Harnik",
+          "goals": 15,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "scorer_rank": 8,
+          "scorer_id": 357,
+          "scorer": "Reus",
+          "goals": 13,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "scorer_rank": 9,
+          "scorer_id": 1490,
+          "scorer": "Raul",
+          "goals": 13,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "scorer_rank": 10,
+          "scorer_id": 513,
+          "scorer": "Ribery",
+          "goals": 12,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "scorer_rank": 1,
+          "scorer_id": 114,
+          "scorer": "Kießling",
+          "goals": 25,
+          "penalties": 3,
+          "penalty_share": "0.12000000000000000000"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "scorer_rank": 2,
+          "scorer_id": 1478,
+          "scorer": "Robert Lewandowski",
+          "goals": 24,
+          "penalties": 1,
+          "penalty_share": "0.04166666666666666667"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "scorer_rank": 3,
+          "scorer_id": 518,
+          "scorer": "Meier",
+          "goals": 16,
+          "penalties": 3,
+          "penalty_share": "0.18750000000000000000"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "scorer_rank": 4,
+          "scorer_id": 803,
+          "scorer": "Ibisevic",
+          "goals": 15,
+          "penalties": 5,
+          "penalty_share": "0.33333333333333333333"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "scorer_rank": 5,
+          "scorer_id": 1904,
+          "scorer": "Mandzukic",
+          "goals": 15,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "scorer_rank": 6,
+          "scorer_id": 357,
+          "scorer": "Reus",
+          "goals": 14,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "scorer_rank": 7,
+          "scorer_id": 1133,
+          "scorer": "Szalai",
+          "goals": 13,
+          "penalties": 1,
+          "penalty_share": "0.07692307692307692308"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "scorer_rank": 8,
+          "scorer_id": 484,
+          "scorer": "Diouf",
+          "goals": 12,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "scorer_rank": 9,
+          "scorer_id": 1582,
+          "scorer": "Son",
+          "goals": 12,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2012,
+          "scorer_rank": 10,
+          "scorer_id": 7446,
+          "scorer": "Rudnevs",
+          "goals": 12,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "scorer_rank": 1,
+          "scorer_id": 1478,
+          "scorer": "Robert Lewandowski",
+          "goals": 20,
+          "penalties": 4,
+          "penalty_share": "0.20000000000000000000"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "scorer_rank": 2,
+          "scorer_id": 11532,
+          "scorer": "Mandzukic, Mario",
+          "goals": 18,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "scorer_rank": 3,
+          "scorer_id": 11540,
+          "scorer": "Drmic",
+          "goals": 17,
+          "penalties": 1,
+          "penalty_share": "0.05882352941176470588"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "scorer_rank": 4,
+          "scorer_id": 357,
+          "scorer": "Reus",
+          "goals": 16,
+          "penalties": 6,
+          "penalty_share": "0.37500000000000000000"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "scorer_rank": 5,
+          "scorer_id": 777,
+          "scorer": "Ramos",
+          "goals": 16,
+          "penalties": 3,
+          "penalty_share": "0.18750000000000000000"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "scorer_rank": 6,
+          "scorer_id": 1964,
+          "scorer": "Firmino",
+          "goals": 16,
+          "penalties": 2,
+          "penalty_share": "0.12500000000000000000"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "scorer_rank": 7,
+          "scorer_id": 60,
+          "scorer": "Raffael",
+          "goals": 15,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "scorer_rank": 8,
+          "scorer_id": 114,
+          "scorer": "Kießling",
+          "goals": 15,
+          "penalties": 2,
+          "penalty_share": "0.13333333333333333333"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "scorer_rank": 9,
+          "scorer_id": 1208,
+          "scorer": "Okazaki",
+          "goals": 15,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2013,
+          "scorer_rank": 10,
+          "scorer_id": 116,
+          "scorer": "Olic",
+          "goals": 14,
+          "penalties": 0,
+          "penalty_share": "0E-20"
+        }
+      ]
+    },
+    "Q09a": {
+      "title": "Stadium attendance, known observations only",
+      "rows": 274,
+      "sample": [
+        {
+          "venue_id": 676,
+          "stadium": "Westfalenstadion",
+          "city": "",
+          "matches": 1,
+          "known": 1,
+          "average_attendance": "80645.0"
+        },
+        {
+          "venue_id": 764,
+          "stadium": "Signal-Iduna Park",
+          "city": "Dortmund",
+          "matches": 3,
+          "known": 1,
+          "average_attendance": "80100.0"
+        },
+        {
+          "venue_id": 672,
+          "stadium": "Signal-Iduna-Park",
+          "city": "",
+          "matches": 1,
+          "known": 1,
+          "average_attendance": "80000.0"
+        },
+        {
+          "venue_id": 35,
+          "stadium": "Signal Iduna Park",
+          "city": "Dortmund",
+          "matches": 56,
+          "known": 47,
+          "average_attendance": "78129.6"
+        },
+        {
+          "venue_id": 184,
+          "stadium": "Signal-Iduna-Park",
+          "city": "Dortmund",
+          "matches": 37,
+          "known": 36,
+          "average_attendance": "75759.8"
+        },
+        {
+          "venue_id": 427,
+          "stadium": "Rhein-Energie-Stadion",
+          "city": "Köln",
+          "matches": 16,
+          "known": 15,
+          "average_attendance": "73353.3"
+        },
+        {
+          "venue_id": 653,
+          "stadium": "Allianz Arena",
+          "city": "",
+          "matches": 1,
+          "known": 1,
+          "average_attendance": "71000.0"
+        },
+        {
+          "venue_id": 665,
+          "stadium": "Alianz-Arena",
+          "city": "München",
+          "matches": 5,
+          "known": 2,
+          "average_attendance": "71000.0"
+        },
+        {
+          "venue_id": 669,
+          "stadium": "Allianz-Arena",
+          "city": "",
+          "matches": 1,
+          "known": 1,
+          "average_attendance": "71000.0"
+        },
+        {
+          "venue_id": 385,
+          "stadium": "Arena Auf Schalke",
+          "city": "Gelsenkirchen",
+          "matches": 1,
+          "known": 1,
+          "average_attendance": "61673.0"
+        },
+        {
+          "venue_id": 1316,
+          "stadium": "Veltins Arena",
+          "city": "Geldenkirchen",
+          "matches": 1,
+          "known": 1,
+          "average_attendance": "61433.0"
+        },
+        {
+          "venue_id": 659,
+          "stadium": "Veltins-Arena",
+          "city": "",
+          "matches": 2,
+          "known": 2,
+          "average_attendance": "61336.5"
+        },
+        {
+          "venue_id": 403,
+          "stadium": "Veltins-Arena",
+          "city": "Gelsenkirchen",
+          "matches": 64,
+          "known": 57,
+          "average_attendance": "61067.2"
+        },
+        {
+          "venue_id": 983,
+          "stadium": " Veltins Arena",
+          "city": "Schalke",
+          "matches": 9,
+          "known": 1,
+          "average_attendance": "60000.0"
+        },
+        {
+          "venue_id": 178,
+          "stadium": "Allianz-Arena",
+          "city": "München",
+          "matches": 22,
+          "known": 21,
+          "average_attendance": "55685.7"
+        },
+        {
+          "venue_id": 362,
+          "stadium": "Imtech-Arena",
+          "city": "Hamburg",
+          "matches": 11,
+          "known": 10,
+          "average_attendance": "54741.1"
+        },
+        {
+          "venue_id": 34,
+          "stadium": "Allianz Arena",
+          "city": "München",
+          "matches": 112,
+          "known": 92,
+          "average_attendance": "54722.0"
+        },
+        {
+          "venue_id": 33,
+          "stadium": "Veltins Arena",
+          "city": "Gelsenkirchen",
+          "matches": 24,
+          "known": 15,
+          "average_attendance": "54483.6"
+        },
+        {
+          "venue_id": 674,
+          "stadium": "Imtech-Arena",
+          "city": "",
+          "matches": 3,
+          "known": 3,
+          "average_attendance": "53333.3"
+        },
+        {
+          "venue_id": 656,
+          "stadium": "Imtech-Arena",
+          "city": "Stadt",
+          "matches": 1,
+          "known": 1,
+          "average_attendance": "53121.0"
+        },
+        {
+          "venue_id": 493,
+          "stadium": "Mercedes-Benz Arena",
+          "city": "Stuttgart",
+          "matches": 44,
+          "known": 38,
+          "average_attendance": "52922.1"
+        },
+        {
+          "venue_id": 404,
+          "stadium": "Imtech Arena",
+          "city": "Hamburg ",
+          "matches": 33,
+          "known": 28,
+          "average_attendance": "52301.0"
+        },
+        {
+          "venue_id": 1295,
+          "stadium": "Merkur Spielarena",
+          "city": "Düsseldorf",
+          "matches": 3,
+          "known": 1,
+          "average_attendance": "52000.0"
+        },
+        {
+          "venue_id": 934,
+          "stadium": "Olympiastadion Berlin",
+          "city": "Berlin",
+          "matches": 1,
+          "known": 1,
+          "average_attendance": "51953.0"
+        },
+        {
+          "venue_id": 445,
+          "stadium": "Stadion im Borussia-Park",
+          "city": "Mönchengladbach",
+          "matches": 19,
+          "known": 19,
+          "average_attendance": "51704.9"
+        },
+        {
+          "venue_id": 426,
+          "stadium": "Mercedes-Benz-Arena",
+          "city": "Stuttgart",
+          "matches": 14,
+          "known": 14,
+          "average_attendance": "51591.4"
+        },
+        {
+          "venue_id": 436,
+          "stadium": "Stadion im Borussia-Park",
+          "city": "Gladbach",
+          "matches": 2,
+          "known": 2,
+          "average_attendance": "50204.5"
+        },
+        {
+          "venue_id": 508,
+          "stadium": "Gottlieb-Daimler-Stadion",
+          "city": "Stuttgart",
+          "matches": 1,
+          "known": 1,
+          "average_attendance": "50000.0"
+        },
+        {
+          "venue_id": 649,
+          "stadium": "Stadion im Borussia-Park",
+          "city": "Stadt",
+          "matches": 2,
+          "known": 2,
+          "average_attendance": "50000.0"
+        },
+        {
+          "venue_id": 673,
+          "stadium": "Stadion Nürnberg",
+          "city": "",
+          "matches": 1,
+          "known": 1,
+          "average_attendance": "50000.0"
+        },
+        {
+          "venue_id": 444,
+          "stadium": "Borussia-Park",
+          "city": "Mönchengladbach",
+          "matches": 47,
+          "known": 43,
+          "average_attendance": "49887.4"
+        },
+        {
+          "venue_id": 709,
+          "stadium": " Mercedes-Benz Arena",
+          "city": "Stuttgart",
+          "matches": 3,
+          "known": 2,
+          "average_attendance": "49750.0"
+        },
+        {
+          "venue_id": 1169,
+          "stadium": null,
+          "city": "Stuttgart",
+          "matches": 1,
+          "known": 1,
+          "average_attendance": "49670.0"
+        },
+        {
+          "venue_id": 671,
+          "stadium": "Commerzbank-Arena",
+          "city": "",
+          "matches": 2,
+          "known": 2,
+          "average_attendance": "49300.0"
+        },
+        {
+          "venue_id": 643,
+          "stadium": "Mercedes-Benz-Arena",
+          "city": "",
+          "matches": 3,
+          "known": 3,
+          "average_attendance": "49180.3"
+        },
+        {
+          "venue_id": 1030,
+          "stadium": "Volksparkstadion",
+          "city": "Hamburg",
+          "matches": 37,
+          "known": 34,
+          "average_attendance": "48765.1"
+        },
+        {
+          "venue_id": 654,
+          "stadium": "Mercedes-Benz-Arena",
+          "city": "Stadt",
+          "matches": 2,
+          "known": 2,
+          "average_attendance": "48700.0"
+        },
+        {
+          "venue_id": 32,
+          "stadium": "Borussia Park",
+          "city": "Mönchengladbach",
+          "matches": 18,
+          "known": 10,
+          "average_attendance": "48476.7"
+        },
+        {
+          "venue_id": 31,
+          "stadium": "Rhein Energie Stadion ",
+          "city": "Köln",
+          "matches": 9,
+          "known": 6,
+          "average_attendance": "48316.7"
+        },
+        {
+          "venue_id": 645,
+          "stadium": "Stadion im Borussia-Park",
+          "city": "",
+          "matches": 2,
+          "known": 2,
+          "average_attendance": "48096.5"
+        }
+      ]
+    },
+    "Q09b": {
+      "title": "Attendance and home points correlation",
+      "rows": 2,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "attendance_observations": 1471,
+          "matches": 4896,
+          "pearson_r": 0.1314568877418326
+        },
+        {
+          "league_shortcut": "bl2",
+          "attendance_observations": 1101,
+          "matches": 4896,
+          "pearson_r": 0.06753720803981426
+        }
+      ]
+    },
+    "Q10": {
+      "title": "Highest-scoring matchdays, including ties",
+      "rows": 1,
+      "sample": [
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2020,
+          "matchday": 32,
+          "matches": 9,
+          "goals": 46,
+          "goal_rank": 1
+        }
+      ]
+    },
+    "Q11": {
+      "title": "Each unmatched API points total and exact reason",
+      "rows": 18,
+      "sample": [
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "Hertha BSC",
+          "official_points": 0,
+          "computed_points": 74,
+          "points_diff": 74,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "FC Augsburg",
+          "official_points": 0,
+          "computed_points": 65,
+          "points_diff": 65,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "VfL Bochum",
+          "official_points": 0,
+          "computed_points": 65,
+          "points_diff": 65,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "SpVgg Greuther Fürth",
+          "official_points": 0,
+          "computed_points": 61,
+          "points_diff": 61,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "Erzgebirge Aue",
+          "official_points": 0,
+          "computed_points": 56,
+          "points_diff": 56,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "Energie Cottbus",
+          "official_points": 0,
+          "computed_points": 55,
+          "points_diff": 55,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "Fortuna Düsseldorf",
+          "official_points": 0,
+          "computed_points": 53,
+          "points_diff": 53,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "MSV Duisburg",
+          "official_points": 0,
+          "computed_points": 52,
+          "points_diff": 52,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "TSV 1860 München",
+          "official_points": 0,
+          "computed_points": 52,
+          "points_diff": 52,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them. Published table additionally applied a two-point deduction (50 published)."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "Alemannia Aachen",
+          "official_points": 0,
+          "computed_points": 48,
+          "points_diff": 48,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "1. FC Union Berlin",
+          "official_points": 0,
+          "computed_points": 42,
+          "points_diff": 42,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "SC Paderborn 07",
+          "official_points": 0,
+          "computed_points": 39,
+          "points_diff": 39,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "FSV Frankfurt",
+          "official_points": 0,
+          "computed_points": 38,
+          "points_diff": 38,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "FC Ingolstadt 04",
+          "official_points": 0,
+          "computed_points": 37,
+          "points_diff": 37,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "Karlsruher SC",
+          "official_points": 0,
+          "computed_points": 33,
+          "points_diff": 33,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "VfL Osnabrück",
+          "official_points": 0,
+          "computed_points": 31,
+          "points_diff": 31,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "Rot-Weiss Oberhausen",
+          "official_points": 0,
+          "computed_points": 28,
+          "points_diff": 28,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them."
+        },
+        {
+          "league_shortcut": "bl2",
+          "season_start_year": 2010,
+          "team_name": "DSC Arminia Bielefeld",
+          "official_points": 0,
+          "computed_points": 20,
+          "points_diff": 20,
+          "official_played": 0,
+          "reason": "OpenLigaDB supplies an all-zero BL2 2010/11 table. Legacy final scores use type 0, a likely reason the endpoint misses them. Published table additionally applied a three-point deduction (17 published)."
+        }
+      ]
+    },
+    "Q12": {
+      "title": "Goal-event reconciliation and main discrepancy categories",
+      "rows": 3,
+      "sample": [
+        {
+          "league_shortcut": null,
+          "matches": 9792,
+          "mismatches": 367,
+          "fraction_mismatch": "0.03747957516339869281",
+          "no_events": 152,
+          "too_few_events": 112,
+          "extra_events": 103,
+          "rejected_goal_records": 1
+        },
+        {
+          "league_shortcut": "bl1",
+          "matches": 4896,
+          "mismatches": 100,
+          "fraction_mismatch": "0.02042483660130718954",
+          "no_events": 18,
+          "too_few_events": 13,
+          "extra_events": 69,
+          "rejected_goal_records": 1
+        },
+        {
+          "league_shortcut": "bl2",
+          "matches": 4896,
+          "mismatches": 267,
+          "fraction_mismatch": "0.05453431372549019608",
+          "no_events": 134,
+          "too_few_events": 99,
+          "extra_events": 34,
+          "rejected_goal_records": 0
+        }
+      ]
+    },
+    "Q13": {
+      "title": "Longest unbeaten streak per club, gaps and islands",
+      "rows": 55,
+      "sample": [
+        {
+          "team_name": "FC Bayern München",
+          "matches": 53,
+          "first_kickoff": "2012-11-03 17:30:00+00:00",
+          "last_kickoff": "2014-03-29 14:30:00+00:00"
+        },
+        {
+          "team_name": "Bayer 04 Leverkusen",
+          "matches": 35,
+          "first_kickoff": "2023-08-19 13:30:00+00:00",
+          "last_kickoff": "2024-08-23 18:30:00+00:00"
+        },
+        {
+          "team_name": "Borussia Dortmund",
+          "matches": 31,
+          "first_kickoff": "2011-09-24 13:30:00+00:00",
+          "last_kickoff": "2012-09-15 13:30:00+00:00"
+        },
+        {
+          "team_name": "FC St. Pauli",
+          "matches": 25,
+          "first_kickoff": "2023-04-29 11:00:00+00:00",
+          "last_kickoff": "2024-02-03 12:00:00+00:00"
+        },
+        {
+          "team_name": "Fortuna Düsseldorf",
+          "matches": 25,
+          "first_kickoff": "2011-04-02 11:00:00+00:00",
+          "last_kickoff": "2011-12-10 12:00:00+00:00"
+        },
+        {
+          "team_name": "Hertha BSC",
+          "matches": 21,
+          "first_kickoff": "2012-08-24 16:00:00+00:00",
+          "last_kickoff": "2013-02-25 19:15:00+00:00"
+        },
+        {
+          "team_name": "SV Darmstadt 98",
+          "matches": 21,
+          "first_kickoff": "2022-07-22 16:30:00+00:00",
+          "last_kickoff": "2023-02-25 19:30:00+00:00"
+        },
+        {
+          "team_name": "1. FC Union Berlin",
+          "matches": 19,
+          "first_kickoff": "2018-05-06 13:30:00+00:00",
+          "last_kickoff": "2018-12-15 12:00:00+00:00"
+        },
+        {
+          "team_name": "RB Leipzig",
+          "matches": 19,
+          "first_kickoff": "2024-03-02 14:30:00+00:00",
+          "last_kickoff": "2024-10-26 13:30:00+00:00"
+        },
+        {
+          "team_name": "1. FC Nürnberg",
+          "matches": 18,
+          "first_kickoff": "2015-10-17 11:00:00+00:00",
+          "last_kickoff": "2016-04-03 11:30:00+00:00"
+        },
+        {
+          "team_name": "DSC Arminia Bielefeld",
+          "matches": 18,
+          "first_kickoff": "2020-01-28 17:30:00+00:00",
+          "last_kickoff": "2020-09-26 13:30:00+00:00"
+        },
+        {
+          "team_name": "FC Ingolstadt 04",
+          "matches": 17,
+          "first_kickoff": "2014-04-20 11:30:00+00:00",
+          "last_kickoff": "2014-11-09 12:30:00+00:00"
+        },
+        {
+          "team_name": "Hannover 96",
+          "matches": 17,
+          "first_kickoff": "2017-03-11 12:00:00+00:00",
+          "last_kickoff": "2017-09-24 13:30:00+00:00"
+        },
+        {
+          "team_name": "TSG Hoffenheim",
+          "matches": 17,
+          "first_kickoff": "2016-08-28 15:30:00+00:00",
+          "last_kickoff": "2017-01-21 14:30:00+00:00"
+        },
+        {
+          "team_name": "1. FC Kaiserslautern",
+          "matches": 16,
+          "first_kickoff": "2012-08-06 18:15:00+00:00",
+          "last_kickoff": "2012-11-27 16:30:00+00:00"
+        },
+        {
+          "team_name": "SC Paderborn 07",
+          "matches": 16,
+          "first_kickoff": "2011-08-21 11:30:00+00:00",
+          "last_kickoff": "2012-02-03 17:00:00+00:00"
+        },
+        {
+          "team_name": "1. FC Köln",
+          "matches": 15,
+          "first_kickoff": "2012-11-09 17:00:00+00:00",
+          "last_kickoff": "2013-03-31 11:30:00+00:00"
+        },
+        {
+          "team_name": "Eintracht Braunschweig",
+          "matches": 15,
+          "first_kickoff": "2012-05-06 11:30:00+00:00",
+          "last_kickoff": "2012-11-17 12:00:00+00:00"
+        },
+        {
+          "team_name": "Eintracht Frankfurt",
+          "matches": 15,
+          "first_kickoff": "2011-07-15 18:30:00+00:00",
+          "last_kickoff": "2011-11-20 12:30:00+00:00"
+        },
+        {
+          "team_name": "VfL Bochum",
+          "matches": 15,
+          "first_kickoff": "2010-11-26 17:00:00+00:00",
+          "last_kickoff": "2011-04-04 18:15:00+00:00"
+        },
+        {
+          "team_name": "SpVgg Greuther Fürth",
+          "matches": 14,
+          "first_kickoff": "2012-02-12 12:30:00+00:00",
+          "last_kickoff": "2012-05-06 11:30:00+00:00"
+        },
+        {
+          "team_name": "Borussia Mönchengladbach",
+          "matches": 13,
+          "first_kickoff": "2015-02-14 14:30:00+00:00",
+          "last_kickoff": "2015-05-16 13:30:00+00:00"
+        },
+        {
+          "team_name": "FC Schalke 04",
+          "matches": 12,
+          "first_kickoff": "2026-02-07 12:00:00+00:00",
+          "last_kickoff": "2026-05-02 18:30:00+00:00"
+        },
+        {
+          "team_name": "Hamburger SV",
+          "matches": 12,
+          "first_kickoff": "2021-08-22 11:30:00+00:00",
+          "last_kickoff": "2021-11-28 12:30:00+00:00"
+        },
+        {
+          "team_name": "Karlsruher SC",
+          "matches": 12,
+          "first_kickoff": "2013-10-20 11:30:00+00:00",
+          "last_kickoff": "2014-02-22 12:00:00+00:00"
+        },
+        {
+          "team_name": "SC Freiburg",
+          "matches": 12,
+          "first_kickoff": "2016-02-21 12:30:00+00:00",
+          "last_kickoff": "2016-05-08 13:30:00+00:00"
+        },
+        {
+          "team_name": "SV Werder Bremen",
+          "matches": 12,
+          "first_kickoff": "2019-01-19 14:30:00+00:00",
+          "last_kickoff": "2019-04-13 13:30:00+00:00"
+        },
+        {
+          "team_name": "1. FSV Mainz 05",
+          "matches": 11,
+          "first_kickoff": "2024-03-16 14:30:00+00:00",
+          "last_kickoff": "2024-08-31 13:30:00+00:00"
+        },
+        {
+          "team_name": "FC Augsburg",
+          "matches": 11,
+          "first_kickoff": "2010-10-22 16:00:00+00:00",
+          "last_kickoff": "2011-01-21 17:00:00+00:00"
+        },
+        {
+          "team_name": "VfB Stuttgart",
+          "matches": 11,
+          "first_kickoff": "2024-01-27 14:30:00+00:00",
+          "last_kickoff": "2024-04-13 16:30:00+00:00"
+        },
+        {
+          "team_name": "VfL Wolfsburg",
+          "matches": 11,
+          "first_kickoff": "2014-11-30 14:30:00+00:00",
+          "last_kickoff": "2015-03-01 16:30:00+00:00"
+        },
+        {
+          "team_name": "Erzgebirge Aue",
+          "matches": 10,
+          "first_kickoff": "2010-09-19 11:30:00+00:00",
+          "last_kickoff": "2010-11-21 12:30:00+00:00"
+        },
+        {
+          "team_name": "Holstein Kiel",
+          "matches": 10,
+          "first_kickoff": "2017-09-22 16:30:00+00:00",
+          "last_kickoff": "2017-12-08 17:30:00+00:00"
+        },
+        {
+          "team_name": "Jahn Regensburg",
+          "matches": 10,
+          "first_kickoff": "2018-09-23 11:30:00+00:00",
+          "last_kickoff": "2018-11-30 17:30:00+00:00"
+        },
+        {
+          "team_name": "TSV 1860 München",
+          "matches": 10,
+          "first_kickoff": "2010-09-19 11:30:00+00:00",
+          "last_kickoff": "2010-11-21 12:30:00+00:00"
+        },
+        {
+          "team_name": "VfL Osnabrück",
+          "matches": 10,
+          "first_kickoff": "2020-06-16 16:30:00+00:00",
+          "last_kickoff": "2020-11-08 12:30:00+00:00"
+        },
+        {
+          "team_name": "1. FC Heidenheim 1846",
+          "matches": 9,
+          "first_kickoff": "2018-12-02 12:30:00+00:00",
+          "last_kickoff": "2019-02-22 17:30:00+00:00"
+        },
+        {
+          "team_name": "SV 07 Elversberg",
+          "matches": 9,
+          "first_kickoff": "2025-03-28 17:30:00+00:00",
+          "last_kickoff": "2025-08-02 11:00:00+00:00"
+        },
+        {
+          "team_name": "SV Sandhausen",
+          "matches": 9,
+          "first_kickoff": "2019-10-28 19:30:00+00:00",
+          "last_kickoff": "2020-01-29 19:30:00+00:00"
+        },
+        {
+          "team_name": "1. FC Magdeburg",
+          "matches": 8,
+          "first_kickoff": "2024-08-03 11:00:00+00:00",
+          "last_kickoff": "2024-10-06 11:30:00+00:00"
+        }
+      ]
+    },
+    "Q14": {
+      "title": "Rolling points in each club's last five matches",
+      "rows": 19584,
+      "sample": [
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 9999,
+          "kickoff_utc": "2010-08-22 15:30:00+00:00",
+          "gf": 2,
+          "ga": 0,
+          "points": 3,
+          "last_five_points": 3
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10009,
+          "kickoff_utc": "2010-08-29 13:30:00+00:00",
+          "gf": 3,
+          "ga": 6,
+          "points": 0,
+          "last_five_points": 3
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10024,
+          "kickoff_utc": "2010-09-11 13:30:00+00:00",
+          "gf": 2,
+          "ga": 2,
+          "points": 1,
+          "last_five_points": 4
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10028,
+          "kickoff_utc": "2010-09-19 15:30:00+00:00",
+          "gf": 0,
+          "ga": 0,
+          "points": 1,
+          "last_five_points": 5
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10034,
+          "kickoff_utc": "2010-09-22 18:00:00+00:00",
+          "gf": 2,
+          "ga": 1,
+          "points": 3,
+          "last_five_points": 8
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10046,
+          "kickoff_utc": "2010-09-25 13:30:00+00:00",
+          "gf": 4,
+          "ga": 1,
+          "points": 3,
+          "last_five_points": 8
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10052,
+          "kickoff_utc": "2010-10-03 15:30:00+00:00",
+          "gf": 2,
+          "ga": 2,
+          "points": 1,
+          "last_five_points": 9
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10064,
+          "kickoff_utc": "2010-10-16 16:30:00+00:00",
+          "gf": 3,
+          "ga": 2,
+          "points": 3,
+          "last_five_points": 11
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10070,
+          "kickoff_utc": "2010-10-24 15:30:00+00:00",
+          "gf": 0,
+          "ga": 1,
+          "points": 0,
+          "last_five_points": 10
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10080,
+          "kickoff_utc": "2010-10-30 16:30:00+00:00",
+          "gf": 1,
+          "ga": 0,
+          "points": 3,
+          "last_five_points": 10
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10089,
+          "kickoff_utc": "2010-11-07 16:30:00+00:00",
+          "gf": 3,
+          "ga": 1,
+          "points": 3,
+          "last_five_points": 10
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10105,
+          "kickoff_utc": "2010-11-13 14:30:00+00:00",
+          "gf": 1,
+          "ga": 0,
+          "points": 3,
+          "last_five_points": 12
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10107,
+          "kickoff_utc": "2010-11-20 17:30:00+00:00",
+          "gf": 1,
+          "ga": 1,
+          "points": 1,
+          "last_five_points": 10
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10120,
+          "kickoff_utc": "2010-11-27 14:30:00+00:00",
+          "gf": 2,
+          "ga": 2,
+          "points": 1,
+          "last_five_points": 11
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10125,
+          "kickoff_utc": "2010-12-05 14:30:00+00:00",
+          "gf": 3,
+          "ga": 2,
+          "points": 3,
+          "last_five_points": 11
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10135,
+          "kickoff_utc": "2010-12-11 14:30:00+00:00",
+          "gf": 4,
+          "ga": 2,
+          "points": 3,
+          "last_five_points": 11
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10144,
+          "kickoff_utc": "2010-12-19 14:30:00+00:00",
+          "gf": 2,
+          "ga": 2,
+          "points": 1,
+          "last_five_points": 9
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10153,
+          "kickoff_utc": "2011-01-14 19:30:00+00:00",
+          "gf": 1,
+          "ga": 3,
+          "points": 0,
+          "last_five_points": 8
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10165,
+          "kickoff_utc": "2011-01-23 14:30:00+00:00",
+          "gf": 3,
+          "ga": 1,
+          "points": 3,
+          "last_five_points": 10
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10171,
+          "kickoff_utc": "2011-01-28 19:30:00+00:00",
+          "gf": 2,
+          "ga": 0,
+          "points": 3,
+          "last_five_points": 10
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10186,
+          "kickoff_utc": "2011-02-05 14:30:00+00:00",
+          "gf": 0,
+          "ga": 1,
+          "points": 0,
+          "last_five_points": 7
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10192,
+          "kickoff_utc": "2011-02-12 14:30:00+00:00",
+          "gf": 3,
+          "ga": 0,
+          "points": 3,
+          "last_five_points": 9
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10196,
+          "kickoff_utc": "2011-02-20 14:30:00+00:00",
+          "gf": 4,
+          "ga": 2,
+          "points": 3,
+          "last_five_points": 12
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10207,
+          "kickoff_utc": "2011-02-27 16:30:00+00:00",
+          "gf": 2,
+          "ga": 2,
+          "points": 1,
+          "last_five_points": 10
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10214,
+          "kickoff_utc": "2011-03-05 17:30:00+00:00",
+          "gf": 3,
+          "ga": 0,
+          "points": 3,
+          "last_five_points": 10
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10227,
+          "kickoff_utc": "2011-03-13 14:30:00+00:00",
+          "gf": 1,
+          "ga": 0,
+          "points": 3,
+          "last_five_points": 13
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10232,
+          "kickoff_utc": "2011-03-20 14:30:00+00:00",
+          "gf": 2,
+          "ga": 0,
+          "points": 3,
+          "last_five_points": 13
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10248,
+          "kickoff_utc": "2011-04-02 13:30:00+00:00",
+          "gf": 1,
+          "ga": 0,
+          "points": 3,
+          "last_five_points": 13
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10251,
+          "kickoff_utc": "2011-04-10 15:30:00+00:00",
+          "gf": 2,
+          "ga": 1,
+          "points": 3,
+          "last_five_points": 15
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10259,
+          "kickoff_utc": "2011-04-17 13:30:00+00:00",
+          "gf": 1,
+          "ga": 5,
+          "points": 0,
+          "last_five_points": 12
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10269,
+          "kickoff_utc": "2011-04-23 13:30:00+00:00",
+          "gf": 2,
+          "ga": 1,
+          "points": 3,
+          "last_five_points": 12
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10283,
+          "kickoff_utc": "2011-04-30 13:30:00+00:00",
+          "gf": 0,
+          "ga": 2,
+          "points": 0,
+          "last_five_points": 9
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10288,
+          "kickoff_utc": "2011-05-07 13:30:00+00:00",
+          "gf": 1,
+          "ga": 1,
+          "points": 1,
+          "last_five_points": 7
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2010,
+          "match_id": 10301,
+          "kickoff_utc": "2011-05-14 13:30:00+00:00",
+          "gf": 1,
+          "ga": 0,
+          "points": 3,
+          "last_five_points": 7
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "match_id": 14010,
+          "kickoff_utc": "2011-08-07 13:30:00+00:00",
+          "gf": 0,
+          "ga": 2,
+          "points": 0,
+          "last_five_points": 7
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "match_id": 14017,
+          "kickoff_utc": "2011-08-14 15:30:00+00:00",
+          "gf": 1,
+          "ga": 0,
+          "points": 3,
+          "last_five_points": 7
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "match_id": 14031,
+          "kickoff_utc": "2011-08-20 13:30:00+00:00",
+          "gf": 1,
+          "ga": 0,
+          "points": 3,
+          "last_five_points": 10
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "match_id": 14035,
+          "kickoff_utc": "2011-08-27 16:30:00+00:00",
+          "gf": 0,
+          "ga": 0,
+          "points": 1,
+          "last_five_points": 10
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "match_id": 14052,
+          "kickoff_utc": "2011-09-09 18:30:00+00:00",
+          "gf": 4,
+          "ga": 1,
+          "points": 3,
+          "last_five_points": 10
+        },
+        {
+          "team_id": 6,
+          "league_shortcut": "bl1",
+          "season_start_year": 2011,
+          "match_id": 14053,
+          "kickoff_utc": "2011-09-17 13:30:00+00:00",
+          "gf": 1,
+          "ga": 4,
+          "points": 0,
+          "last_five_points": 10
+        }
+      ]
+    },
+    "Q15": {
+      "title": "Pre-promotion Elo versus first top-flight season points",
+      "rows": 32,
+      "sample": [
+        {
+          "season_start_year": 2011,
+          "team_name": "FC Augsburg",
+          "pre_promotion_elo": 1571.497728362293,
+          "last_lower_tier_match": "2011-05-15 11:30:00+00:00",
+          "first_bl1_points": 38,
+          "table_rank": 14
+        },
+        {
+          "season_start_year": 2011,
+          "team_name": "Hertha BSC",
+          "pre_promotion_elo": 1595.741195540201,
+          "last_lower_tier_match": "2011-05-15 11:30:00+00:00",
+          "first_bl1_points": 31,
+          "table_rank": 16
+        },
+        {
+          "season_start_year": 2012,
+          "team_name": "Eintracht Frankfurt",
+          "pre_promotion_elo": 1576.982977431043,
+          "last_lower_tier_match": "2012-05-06 11:30:00+00:00",
+          "first_bl1_points": 51,
+          "table_rank": 6
+        },
+        {
+          "season_start_year": 2012,
+          "team_name": "Fortuna Düsseldorf",
+          "pre_promotion_elo": 1580.0327285667988,
+          "last_lower_tier_match": "2012-05-06 11:30:00+00:00",
+          "first_bl1_points": 30,
+          "table_rank": 17
+        },
+        {
+          "season_start_year": 2012,
+          "team_name": "SpVgg Greuther Fürth",
+          "pre_promotion_elo": 1619.1058601170407,
+          "last_lower_tier_match": "2012-05-06 11:30:00+00:00",
+          "first_bl1_points": 21,
+          "table_rank": 18
+        },
+        {
+          "season_start_year": 2013,
+          "team_name": "Eintracht Braunschweig",
+          "pre_promotion_elo": 1549.445417741248,
+          "last_lower_tier_match": "2013-05-19 11:30:00+00:00",
+          "first_bl1_points": 25,
+          "table_rank": 18
+        },
+        {
+          "season_start_year": 2013,
+          "team_name": "Hertha BSC",
+          "pre_promotion_elo": 1592.590409185447,
+          "last_lower_tier_match": "2013-05-19 11:30:00+00:00",
+          "first_bl1_points": 41,
+          "table_rank": 11
+        },
+        {
+          "season_start_year": 2014,
+          "team_name": "1. FC Köln",
+          "pre_promotion_elo": 1592.9031995833227,
+          "last_lower_tier_match": "2014-05-11 13:30:00+00:00",
+          "first_bl1_points": 40,
+          "table_rank": 12
+        },
+        {
+          "season_start_year": 2014,
+          "team_name": "SC Paderborn 07",
+          "pre_promotion_elo": 1548.4646577855588,
+          "last_lower_tier_match": "2014-05-11 13:30:00+00:00",
+          "first_bl1_points": 31,
+          "table_rank": 18
+        },
+        {
+          "season_start_year": 2015,
+          "team_name": "FC Ingolstadt 04",
+          "pre_promotion_elo": 1542.1247554419638,
+          "last_lower_tier_match": "2015-05-24 13:30:00+00:00",
+          "first_bl1_points": 40,
+          "table_rank": 11
+        },
+        {
+          "season_start_year": 2015,
+          "team_name": "SV Darmstadt 98",
+          "pre_promotion_elo": 1541.022597073138,
+          "last_lower_tier_match": "2015-05-24 13:30:00+00:00",
+          "first_bl1_points": 38,
+          "table_rank": 14
+        },
+        {
+          "season_start_year": 2016,
+          "team_name": "RB Leipzig",
+          "pre_promotion_elo": 1567.2143968124983,
+          "last_lower_tier_match": "2016-05-15 13:30:00+00:00",
+          "first_bl1_points": 67,
+          "table_rank": 2
+        },
+        {
+          "season_start_year": 2016,
+          "team_name": "SC Freiburg",
+          "pre_promotion_elo": 1583.8830901273884,
+          "last_lower_tier_match": "2016-05-15 13:30:00+00:00",
+          "first_bl1_points": 48,
+          "table_rank": 7
+        },
+        {
+          "season_start_year": 2017,
+          "team_name": "Hannover 96",
+          "pre_promotion_elo": 1557.246222607667,
+          "last_lower_tier_match": "2017-05-21 13:30:00+00:00",
+          "first_bl1_points": 39,
+          "table_rank": 13
+        },
+        {
+          "season_start_year": 2017,
+          "team_name": "VfB Stuttgart",
+          "pre_promotion_elo": 1569.0798883181053,
+          "last_lower_tier_match": "2017-05-21 13:30:00+00:00",
+          "first_bl1_points": 51,
+          "table_rank": 7
+        },
+        {
+          "season_start_year": 2018,
+          "team_name": "1. FC Nürnberg",
+          "pre_promotion_elo": 1566.5057292278082,
+          "last_lower_tier_match": "2018-05-13 13:30:00+00:00",
+          "first_bl1_points": 19,
+          "table_rank": 18
+        },
+        {
+          "season_start_year": 2018,
+          "team_name": "Fortuna Düsseldorf",
+          "pre_promotion_elo": 1515.0258632604746,
+          "last_lower_tier_match": "2018-05-13 13:30:00+00:00",
+          "first_bl1_points": 44,
+          "table_rank": 10
+        },
+        {
+          "season_start_year": 2019,
+          "team_name": "1. FC Köln",
+          "pre_promotion_elo": 1563.0087786023907,
+          "last_lower_tier_match": "2019-05-19 13:30:00+00:00",
+          "first_bl1_points": 36,
+          "table_rank": 14
+        },
+        {
+          "season_start_year": 2019,
+          "team_name": "1. FC Union Berlin",
+          "pre_promotion_elo": 1569.7011115946939,
+          "last_lower_tier_match": "2019-05-19 13:30:00+00:00",
+          "first_bl1_points": 41,
+          "table_rank": 11
+        },
+        {
+          "season_start_year": 2019,
+          "team_name": "SC Paderborn 07",
+          "pre_promotion_elo": 1546.8975850828942,
+          "last_lower_tier_match": "2019-05-19 13:30:00+00:00",
+          "first_bl1_points": 20,
+          "table_rank": 18
+        },
+        {
+          "season_start_year": 2020,
+          "team_name": "DSC Arminia Bielefeld",
+          "pre_promotion_elo": 1586.9781792593856,
+          "last_lower_tier_match": "2020-06-28 13:30:00+00:00",
+          "first_bl1_points": 35,
+          "table_rank": 15
+        },
+        {
+          "season_start_year": 2020,
+          "team_name": "VfB Stuttgart",
+          "pre_promotion_elo": 1538.9659050009861,
+          "last_lower_tier_match": "2020-06-28 13:30:00+00:00",
+          "first_bl1_points": 45,
+          "table_rank": 9
+        },
+        {
+          "season_start_year": 2021,
+          "team_name": "SpVgg Greuther Fürth",
+          "pre_promotion_elo": 1542.3270062268296,
+          "last_lower_tier_match": "2021-05-23 13:30:00+00:00",
+          "first_bl1_points": 18,
+          "table_rank": 18
+        },
+        {
+          "season_start_year": 2021,
+          "team_name": "VfL Bochum",
+          "pre_promotion_elo": 1557.7548699694444,
+          "last_lower_tier_match": "2021-05-23 13:30:00+00:00",
+          "first_bl1_points": 42,
+          "table_rank": 13
+        },
+        {
+          "season_start_year": 2022,
+          "team_name": "FC Schalke 04",
+          "pre_promotion_elo": 1564.3361798963695,
+          "last_lower_tier_match": "2022-05-15 13:30:00+00:00",
+          "first_bl1_points": 31,
+          "table_rank": 17
+        },
+        {
+          "season_start_year": 2022,
+          "team_name": "SV Werder Bremen",
+          "pre_promotion_elo": 1557.8918474506522,
+          "last_lower_tier_match": "2022-05-15 13:30:00+00:00",
+          "first_bl1_points": 36,
+          "table_rank": 13
+        },
+        {
+          "season_start_year": 2023,
+          "team_name": "1. FC Heidenheim 1846",
+          "pre_promotion_elo": 1580.9351308625862,
+          "last_lower_tier_match": "2023-05-28 13:30:00+00:00",
+          "first_bl1_points": 42,
+          "table_rank": 8
+        },
+        {
+          "season_start_year": 2023,
+          "team_name": "SV Darmstadt 98",
+          "pre_promotion_elo": 1580.8149165157934,
+          "last_lower_tier_match": "2023-05-28 13:30:00+00:00",
+          "first_bl1_points": 17,
+          "table_rank": 18
+        },
+        {
+          "season_start_year": 2024,
+          "team_name": "FC St. Pauli",
+          "pre_promotion_elo": 1601.3448352531102,
+          "last_lower_tier_match": "2024-05-19 13:30:00+00:00",
+          "first_bl1_points": 32,
+          "table_rank": 14
+        },
+        {
+          "season_start_year": 2024,
+          "team_name": "Holstein Kiel",
+          "pre_promotion_elo": 1576.5319158052334,
+          "last_lower_tier_match": "2024-05-19 13:30:00+00:00",
+          "first_bl1_points": 25,
+          "table_rank": 17
+        },
+        {
+          "season_start_year": 2025,
+          "team_name": "1. FC Köln",
+          "pre_promotion_elo": 1540.8458259127087,
+          "last_lower_tier_match": "2025-05-18 13:30:00+00:00",
+          "first_bl1_points": 32,
+          "table_rank": 14
+        },
+        {
+          "season_start_year": 2025,
+          "team_name": "Hamburger SV",
+          "pre_promotion_elo": 1632.5394240179494,
+          "last_lower_tier_match": "2025-05-18 13:30:00+00:00",
+          "first_bl1_points": 38,
+          "table_rank": 13
+        }
+      ]
+    },
+    "Q16": {
+      "title": "Ten highest post-match Elo readings",
+      "rows": 10,
+      "sample": [
+        {
+          "team_name": "FC Bayern München",
+          "league_shortcut": "bl1",
+          "season_start_year": 2025,
+          "match_id": 77528,
+          "kickoff_utc": "2026-04-25 13:30:00+00:00",
+          "rating_after": 1975.6669613043064
+        },
+        {
+          "team_name": "FC Bayern München",
+          "league_shortcut": "bl1",
+          "season_start_year": 2025,
+          "match_id": 77554,
+          "kickoff_utc": "2026-05-16 13:30:00+00:00",
+          "rating_after": 1975.3445237264339
+        },
+        {
+          "team_name": "FC Bayern München",
+          "league_shortcut": "bl1",
+          "season_start_year": 2025,
+          "match_id": 77518,
+          "kickoff_utc": "2026-04-19 15:30:00+00:00",
+          "rating_after": 1974.2740188607972
+        },
+        {
+          "team_name": "FC Bayern München",
+          "league_shortcut": "bl1",
+          "season_start_year": 2025,
+          "match_id": 77549,
+          "kickoff_utc": "2026-05-09 16:30:00+00:00",
+          "rating_after": 1973.2503026280529
+        },
+        {
+          "team_name": "FC Bayern München",
+          "league_shortcut": "bl1",
+          "season_start_year": 2025,
+          "match_id": 77536,
+          "kickoff_utc": "2026-05-02 13:30:00+00:00",
+          "rating_after": 1972.2076015587527
+        },
+        {
+          "team_name": "FC Bayern München",
+          "league_shortcut": "bl1",
+          "season_start_year": 2025,
+          "match_id": 77515,
+          "kickoff_utc": "2026-04-11 16:30:00+00:00",
+          "rating_after": 1971.7319085929878
+        },
+        {
+          "team_name": "FC Bayern München",
+          "league_shortcut": "bl1",
+          "season_start_year": 2025,
+          "match_id": 77502,
+          "kickoff_utc": "2026-04-04 13:30:00+00:00",
+          "rating_after": 1968.9870884695029
+        },
+        {
+          "team_name": "FC Bayern München",
+          "league_shortcut": "bl1",
+          "season_start_year": 2025,
+          "match_id": 77491,
+          "kickoff_utc": "2026-03-21 14:30:00+00:00",
+          "rating_after": 1967.5805687844736
+        },
+        {
+          "team_name": "FC Bayern München",
+          "league_shortcut": "bl1",
+          "season_start_year": 2025,
+          "match_id": 77473,
+          "kickoff_utc": "2026-03-06 19:30:00+00:00",
+          "rating_after": 1966.9693388636038
+        },
+        {
+          "team_name": "FC Bayern München",
+          "league_shortcut": "bl1",
+          "season_start_year": 2025,
+          "match_id": 77482,
+          "kickoff_utc": "2026-03-14 14:30:00+00:00",
+          "rating_after": 1965.829631071669
+        }
+      ]
+    },
+    "Q17": {
+      "title": "Test seasons and the stronger side's win rate",
+      "rows": 2,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "matches_with_favourite": 2142,
+          "favourites_won": 1079,
+          "favourite_win_rate": "0.50373482726423902894"
+        },
+        {
+          "league_shortcut": "bl2",
+          "matches_with_favourite": 2142,
+          "favourites_won": 971,
+          "favourite_win_rate": "0.45331465919701213819"
+        }
+      ]
+    },
+    "Q18": {
+      "title": "Indexed rolling-form probe. Run before and after sql/02_indexes.sql.",
+      "rows": 28,
+      "sample": [
+        {
+          "QUERY PLAN": "Sort  (cost=101.37..102.73 rows=544 width=66) (actual time=0.790..0.807 rows=544.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "  Sort Key: fact_match.kickoff_utc, fact_match.match_id"
+        },
+        {
+          "QUERY PLAN": "  Sort Method: quicksort  Memory: 54kB"
+        },
+        {
+          "QUERY PLAN": "  Buffers: shared hit=1 read=9"
+        },
+        {
+          "QUERY PLAN": "  ->  WindowAgg  (cost=59.00..76.65 rows=544 width=66) (actual time=0.368..0.700 rows=544.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "        Window: w1 AS (PARTITION BY fact_match.home_team_id ORDER BY fact_match.kickoff_utc, fact_match.match_id ROWS BETWEEN '4'::bigint PRECEDING AND CURRENT ROW)"
+        },
+        {
+          "QUERY PLAN": "        Storage: Memory  Maximum Storage: 17kB"
+        },
+        {
+          "QUERY PLAN": "        Buffers: shared hit=1 read=9"
+        },
+        {
+          "QUERY PLAN": "        ->  Sort  (cost=58.97..60.33 rows=544 width=26) (actual time=0.360..0.378 rows=544.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "              Sort Key: fact_match.home_team_id, fact_match.kickoff_utc, fact_match.match_id"
+        },
+        {
+          "QUERY PLAN": "              Sort Method: quicksort  Memory: 50kB"
+        },
+        {
+          "QUERY PLAN": "              Buffers: shared hit=1 read=9"
+        },
+        {
+          "QUERY PLAN": "              ->  Result  (cost=0.29..34.25 rows=544 width=26) (actual time=0.041..0.208 rows=544.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "                    Buffers: shared hit=1 read=9"
+        },
+        {
+          "QUERY PLAN": "                    ->  Append  (cost=0.29..28.81 rows=544 width=26) (actual time=0.041..0.172 rows=544.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "                          Buffers: shared hit=1 read=9"
+        },
+        {
+          "QUERY PLAN": "                          ->  Index Only Scan using fact_match_home_form_idx on fact_match  (cost=0.29..13.04 rows=272 width=26) (actual time=0.040..0.084 rows=272.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "                                Index Cond: (home_team_id = 40)"
+        },
+        {
+          "QUERY PLAN": "                                Heap Fetches: 0"
+        },
+        {
+          "QUERY PLAN": "                                Index Searches: 1"
+        },
+        {
+          "QUERY PLAN": "                                Buffers: shared read=5"
+        },
+        {
+          "QUERY PLAN": "                          ->  Index Only Scan using fact_match_away_form_idx on fact_match fact_match_1  (cost=0.29..13.04 rows=272 width=26) (actual time=0.019..0.063 rows=272.00 loops=1)"
+        },
+        {
+          "QUERY PLAN": "                                Index Cond: (away_team_id = 40)"
+        },
+        {
+          "QUERY PLAN": "                                Heap Fetches: 0"
+        },
+        {
+          "QUERY PLAN": "                                Index Searches: 1"
+        },
+        {
+          "QUERY PLAN": "                                Buffers: shared hit=1 read=4"
+        },
+        {
+          "QUERY PLAN": "Planning Time: 0.389 ms"
+        },
+        {
+          "QUERY PLAN": "Execution Time: 0.850 ms"
+        }
+      ]
+    },
+    "Q19": {
+      "title": "Actual and Elo expected points from the held-out match forecasts",
+      "rows": 252,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "SC Freiburg",
+          "actual_points": 48,
+          "expected_points": 33.5148319817998,
+          "points_above_model": 14.485168018200193
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "Borussia Mönchengladbach",
+          "actual_points": 65,
+          "expected_points": 53.26734712073449,
+          "points_above_model": 11.732652879265526
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "FC Augsburg",
+          "actual_points": 36,
+          "expected_points": 29.114974051117315,
+          "points_above_model": 6.885025948882683
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "Hertha BSC",
+          "actual_points": 41,
+          "expected_points": 34.914580990516036,
+          "points_above_model": 6.085419009483959
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "Bayer 04 Leverkusen",
+          "actual_points": 63,
+          "expected_points": 57.43995945484209,
+          "points_above_model": 5.56004054515792
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "VfL Wolfsburg",
+          "actual_points": 49,
+          "expected_points": 44.96071553175024,
+          "points_above_model": 4.039284468249754
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "1. FSV Mainz 05",
+          "actual_points": 37,
+          "expected_points": 33.06353519689561,
+          "points_above_model": 3.936464803104392
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "Eintracht Frankfurt",
+          "actual_points": 45,
+          "expected_points": 42.54132652915319,
+          "points_above_model": 2.4586734708468088
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "TSG Hoffenheim",
+          "actual_points": 52,
+          "expected_points": 50.60898050993535,
+          "points_above_model": 1.3910194900646538
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "RB Leipzig",
+          "actual_points": 66,
+          "expected_points": 65.86990684629804,
+          "points_above_model": 0.13009315370197205
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "Borussia Dortmund",
+          "actual_points": 69,
+          "expected_points": 73.58410833355245,
+          "points_above_model": -4.584108333552426
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "1. FC Union Berlin",
+          "actual_points": 41,
+          "expected_points": 45.675370318830794,
+          "points_above_model": -4.675370318830787
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "FC Schalke 04",
+          "actual_points": 39,
+          "expected_points": 43.70767131796638,
+          "points_above_model": -4.70767131796637
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "Fortuna Düsseldorf",
+          "actual_points": 30,
+          "expected_points": 36.11128645621042,
+          "points_above_model": -6.111286456210428
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "SV Werder Bremen",
+          "actual_points": 31,
+          "expected_points": 37.16101972082198,
+          "points_above_model": -6.16101972082197
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "FC Bayern München",
+          "actual_points": 82,
+          "expected_points": 89.23344449758925,
+          "points_above_model": -7.233444497589241
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "1. FC Köln",
+          "actual_points": 36,
+          "expected_points": 44.68183802859076,
+          "points_above_model": -8.68183802859075
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2019,
+          "team_name": "SC Paderborn 07",
+          "actual_points": 20,
+          "expected_points": 39.58329229463257,
+          "points_above_model": -19.583292294632574
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "Eintracht Frankfurt",
+          "actual_points": 60,
+          "expected_points": 47.10889435476555,
+          "points_above_model": 12.891105645234441
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "VfL Wolfsburg",
+          "actual_points": 61,
+          "expected_points": 50.09447618875477,
+          "points_above_model": 10.905523811245228
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "1. FSV Mainz 05",
+          "actual_points": 39,
+          "expected_points": 30.279077092684226,
+          "points_above_model": 8.720922907315767
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "SC Freiburg",
+          "actual_points": 45,
+          "expected_points": 37.24523465467058,
+          "points_above_model": 7.754765345329403
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "1. FC Union Berlin",
+          "actual_points": 50,
+          "expected_points": 43.446977313730095,
+          "points_above_model": 6.553022686269907
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "FC Augsburg",
+          "actual_points": 36,
+          "expected_points": 29.466289365757934,
+          "points_above_model": 6.533710634242076
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "Hertha BSC",
+          "actual_points": 35,
+          "expected_points": 34.88290935044793,
+          "points_above_model": 0.11709064955206927
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "SV Werder Bremen",
+          "actual_points": 31,
+          "expected_points": 32.471676582599656,
+          "points_above_model": -1.4716765825996667
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "1. FC Köln",
+          "actual_points": 33,
+          "expected_points": 35.376857827284944,
+          "points_above_model": -2.376857827284941
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "VfB Stuttgart",
+          "actual_points": 45,
+          "expected_points": 49.38521460132226,
+          "points_above_model": -4.38521460132227
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "RB Leipzig",
+          "actual_points": 65,
+          "expected_points": 69.92625369392869,
+          "points_above_model": -4.926253693928703
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "TSG Hoffenheim",
+          "actual_points": 43,
+          "expected_points": 49.16881431635871,
+          "points_above_model": -6.168814316358716
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "DSC Arminia Bielefeld",
+          "actual_points": 35,
+          "expected_points": 41.96195371268611,
+          "points_above_model": -6.961953712686112
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "Borussia Dortmund",
+          "actual_points": 64,
+          "expected_points": 71.08174800898561,
+          "points_above_model": -7.081748008985594
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "Borussia Mönchengladbach",
+          "actual_points": 49,
+          "expected_points": 56.513665634743354,
+          "points_above_model": -7.513665634743373
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "Bayer 04 Leverkusen",
+          "actual_points": 52,
+          "expected_points": 60.81214114370594,
+          "points_above_model": -8.812141143705956
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "FC Schalke 04",
+          "actual_points": 16,
+          "expected_points": 27.77364670226622,
+          "points_above_model": -11.773646702266227
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2020,
+          "team_name": "FC Bayern München",
+          "actual_points": 78,
+          "expected_points": 89.93748439520422,
+          "points_above_model": -11.937484395204194
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2021,
+          "team_name": "1. FC Köln",
+          "actual_points": 52,
+          "expected_points": 34.88829790090006,
+          "points_above_model": 17.111702099099936
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2021,
+          "team_name": "SC Freiburg",
+          "actual_points": 55,
+          "expected_points": 41.69888422941612,
+          "points_above_model": 13.30111577058387
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2021,
+          "team_name": "FC Augsburg",
+          "actual_points": 38,
+          "expected_points": 25.809194358176143,
+          "points_above_model": 12.190805641823856
+        },
+        {
+          "league_shortcut": "bl1",
+          "season_start_year": 2021,
+          "team_name": "1. FC Union Berlin",
+          "actual_points": 57,
+          "expected_points": 45.01359849009648,
+          "points_above_model": 11.98640150990352
+        }
+      ]
+    },
+    "Q20": {
+      "title": "Held-out Brier performance",
+      "rows": 2,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "matches": 2142,
+          "elo_brier": 0.6085287646470565,
+          "baseline_brier": 0.6504496793203454
+        },
+        {
+          "league_shortcut": "bl2",
+          "matches": 2142,
+          "elo_brier": 0.6362608175736889,
+          "baseline_brier": 0.6512828806177686
+        }
+      ]
+    },
+    "Q21": {
+      "title": "Held-out probability calibration",
+      "rows": 40,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Away",
+          "bucket": 0,
+          "samples": 259,
+          "predicted": 0.05182159858222379,
+          "observed": "0.07722007722007722008"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Away",
+          "bucket": 1,
+          "samples": 346,
+          "predicted": 0.15339868939180645,
+          "observed": "0.21098265895953757225"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Away",
+          "bucket": 2,
+          "samples": 447,
+          "predicted": 0.2494911268763023,
+          "observed": "0.26845637583892617450"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Away",
+          "bucket": 3,
+          "samples": 380,
+          "predicted": 0.3463474594438164,
+          "observed": "0.35263157894736842105"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Away",
+          "bucket": 4,
+          "samples": 276,
+          "predicted": 0.441620149658467,
+          "observed": "0.37318840579710144928"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Away",
+          "bucket": 5,
+          "samples": 170,
+          "predicted": 0.5468180464966772,
+          "observed": "0.50000000000000000000"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Away",
+          "bucket": 6,
+          "samples": 110,
+          "predicted": 0.6475606439528357,
+          "observed": "0.48181818181818181818"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Away",
+          "bucket": 7,
+          "samples": 81,
+          "predicted": 0.7450041269986035,
+          "observed": "0.56790123456790123457"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Away",
+          "bucket": 8,
+          "samples": 57,
+          "predicted": 0.8445283566441116,
+          "observed": "0.70175438596491228070"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Away",
+          "bucket": 9,
+          "samples": 16,
+          "predicted": 0.9218688353649217,
+          "observed": "0.75000000000000000000"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Draw",
+          "bucket": 0,
+          "samples": 164,
+          "predicted": 0.06516273918773505,
+          "observed": "0.10975609756097560976"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Draw",
+          "bucket": 1,
+          "samples": 529,
+          "predicted": 0.15950571622161167,
+          "observed": "0.21172022684310018904"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Draw",
+          "bucket": 2,
+          "samples": 1449,
+          "predicted": 0.2329448766937224,
+          "observed": "0.27605244996549344375"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Home",
+          "bucket": 0,
+          "samples": 112,
+          "predicted": 0.059808693097261556,
+          "observed": "0.18750000000000000000"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Home",
+          "bucket": 1,
+          "samples": 179,
+          "predicted": 0.15385447578696695,
+          "observed": "0.20111731843575418994"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Home",
+          "bucket": 2,
+          "samples": 216,
+          "predicted": 0.25107546061435376,
+          "observed": "0.28703703703703703704"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Home",
+          "bucket": 3,
+          "samples": 358,
+          "predicted": 0.34881132538585996,
+          "observed": "0.33798882681564245810"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Home",
+          "bucket": 4,
+          "samples": 382,
+          "predicted": 0.4506267288369892,
+          "observed": "0.40575916230366492147"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Home",
+          "bucket": 5,
+          "samples": 335,
+          "predicted": 0.5495340590993354,
+          "observed": "0.48656716417910447761"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Home",
+          "bucket": 6,
+          "samples": 218,
+          "predicted": 0.6451025146657663,
+          "observed": "0.54587155963302752294"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Home",
+          "bucket": 7,
+          "samples": 163,
+          "predicted": 0.7475295374701385,
+          "observed": "0.66871165644171779141"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Home",
+          "bucket": 8,
+          "samples": 110,
+          "predicted": 0.8511084320556958,
+          "observed": "0.78181818181818181818"
+        },
+        {
+          "league_shortcut": "bl1",
+          "outcome": "Home",
+          "bucket": 9,
+          "samples": 69,
+          "predicted": 0.9387523239584226,
+          "observed": "0.78260869565217391304"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Away",
+          "bucket": 0,
+          "samples": 14,
+          "predicted": 0.09005641318363881,
+          "observed": "0.14285714285714285714"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Away",
+          "bucket": 1,
+          "samples": 250,
+          "predicted": 0.1657304144163838,
+          "observed": "0.18800000000000000000"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Away",
+          "bucket": 2,
+          "samples": 790,
+          "predicted": 0.2546516338534254,
+          "observed": "0.25443037974683544304"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Away",
+          "bucket": 3,
+          "samples": 732,
+          "predicted": 0.3441780028728756,
+          "observed": "0.34153005464480874317"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Away",
+          "bucket": 4,
+          "samples": 267,
+          "predicted": 0.4383479472689033,
+          "observed": "0.40074906367041198502"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Away",
+          "bucket": 5,
+          "samples": 82,
+          "predicted": 0.5377886833241677,
+          "observed": "0.50000000000000000000"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Away",
+          "bucket": 6,
+          "samples": 7,
+          "predicted": 0.6438880772100859,
+          "observed": "0.28571428571428571429"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Draw",
+          "bucket": 1,
+          "samples": 75,
+          "predicted": 0.1822335364866382,
+          "observed": "0.16000000000000000000"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Draw",
+          "bucket": 2,
+          "samples": 2067,
+          "predicted": 0.24841658880475723,
+          "observed": "0.26511852926947266570"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Home",
+          "bucket": 1,
+          "samples": 15,
+          "predicted": 0.17333830603148567,
+          "observed": "0.20000000000000000000"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Home",
+          "bucket": 2,
+          "samples": 169,
+          "predicted": 0.2572861103629344,
+          "observed": "0.29585798816568047337"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Home",
+          "bucket": 3,
+          "samples": 551,
+          "predicted": 0.35671859724768273,
+          "observed": "0.35027223230490018149"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Home",
+          "bucket": 4,
+          "samples": 771,
+          "predicted": 0.4491955738189254,
+          "observed": "0.44617380025940337224"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Home",
+          "bucket": 5,
+          "samples": 462,
+          "predicted": 0.5421725876769262,
+          "observed": "0.50000000000000000000"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Home",
+          "bucket": 6,
+          "samples": 149,
+          "predicted": 0.641066977828873,
+          "observed": "0.61744966442953020134"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Home",
+          "bucket": 7,
+          "samples": 24,
+          "predicted": 0.7343450528940804,
+          "observed": "0.79166666666666666667"
+        },
+        {
+          "league_shortcut": "bl2",
+          "outcome": "Home",
+          "bucket": 8,
+          "samples": 1,
+          "predicted": 0.8139647620285454,
+          "observed": "0E-20"
+        }
+      ]
+    },
+    "Q22": {
+      "title": "Attendance-policy comparison surrounding the 2019/20 suspension",
+      "rows": 4,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "cohort": "Before shutdown",
+          "matches": 223,
+          "home_win": "0.43049327354260089686"
+        },
+        {
+          "league_shortcut": "bl1",
+          "cohort": "Closed-door restart",
+          "matches": 82,
+          "home_win": "0.31707317073170731707"
+        },
+        {
+          "league_shortcut": "bl2",
+          "cohort": "Before shutdown",
+          "matches": 225,
+          "home_win": "0.41333333333333333333"
+        },
+        {
+          "league_shortcut": "bl2",
+          "cohort": "Closed-door restart",
+          "matches": 81,
+          "home_win": "0.43209876543209876543"
+        }
+      ]
+    },
+    "Q23": {
+      "title": "Held-out round 24 simulation accuracy against uniform position odds",
+      "rows": 2,
+      "sample": [
+        {
+          "league_shortcut": "bl1",
+          "seasons": 7,
+          "club_seasons": 126,
+          "title_brier": "0.000302889365079365079365",
+          "title_uniform": "0.05246913580246913580",
+          "top4_brier": "0.032953200476190476190476",
+          "top4_uniform": "0.17283950617283950617",
+          "bottom3_brier": "0.065844176507936507936508",
+          "bottom3_uniform": "0.13888888888888888889"
+        },
+        {
+          "league_shortcut": "bl2",
+          "seasons": 7,
+          "club_seasons": 126,
+          "title_brier": "0.039547092380952380952381",
+          "title_uniform": "0.05246913580246913580",
+          "top4_brier": "0.041182908571428571428571",
+          "top4_uniform": "0.17283950617283950617",
+          "bottom3_brier": "0.070323777619047619047619",
+          "bottom3_uniform": "0.13888888888888888889"
+        }
+      ]
+    }
+  }
+}

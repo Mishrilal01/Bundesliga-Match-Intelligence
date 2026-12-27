@@ -1,0 +1,31 @@
+Sort  (cost=695.99..697.35 rows=544 width=66) (actual time=5.482..5.497 rows=544.00 loops=1)
+  Sort Key: fact_match.kickoff_utc, fact_match.match_id
+  Sort Method: quicksort  Memory: 54kB
+  Buffers: shared hit=76 read=290
+  ->  WindowAgg  (cost=653.62..671.28 rows=544 width=66) (actual time=5.105..5.405 rows=544.00 loops=1)
+        Window: w1 AS (PARTITION BY fact_match.home_team_id ORDER BY fact_match.kickoff_utc, fact_match.match_id ROWS BETWEEN '4'::bigint PRECEDING AND CURRENT ROW)
+        Storage: Memory  Maximum Storage: 17kB
+        Buffers: shared hit=76 read=290
+        ->  Sort  (cost=653.60..654.96 rows=544 width=26) (actual time=5.097..5.115 rows=544.00 loops=1)
+              Sort Key: fact_match.home_team_id, fact_match.kickoff_utc, fact_match.match_id
+              Sort Method: quicksort  Memory: 50kB
+              Buffers: shared hit=76 read=290
+              ->  Result  (cost=84.32..628.88 rows=544 width=26) (actual time=0.378..4.911 rows=544.00 loops=1)
+                    Buffers: shared hit=76 read=290
+                    ->  Append  (cost=84.32..623.44 rows=544 width=26) (actual time=0.376..4.855 rows=544.00 loops=1)
+                          Buffers: shared hit=76 read=290
+                          ->  Bitmap Heap Scan on fact_match  (cost=84.32..298.32 rows=272 width=26) (actual time=0.375..2.039 rows=272.00 loops=1)
+                                Recheck Cond: (home_team_id = 40)
+                                Filter: (is_finished AND (home_goals_ft IS NOT NULL))
+                                Heap Blocks: exact=100
+                                Buffers: shared hit=33 read=133
+                                ->  Bitmap Index Scan on fact_match_league_shortcut_season_start_year_home_team_id_a_key  (cost=0.00..84.25 rows=272 width=0) (actual time=0.297..0.297 rows=272.00 loops=1)
+                                      Index Cond: (home_team_id = 40)
+                                      Index Searches: 33
+                                      Buffers: shared hit=33 read=33
+                          ->  Seq Scan on fact_match fact_match_1  (cost=0.00..322.40 rows=272 width=26) (actual time=0.028..2.777 rows=272.00 loops=1)
+                                Filter: (is_finished AND (home_goals_ft IS NOT NULL) AND (away_team_id = 40))
+                                Rows Removed by Filter: 9520
+                                Buffers: shared hit=43 read=157
+Planning Time: 0.321 ms
+Execution Time: 5.545 ms

@@ -1,0 +1,28 @@
+Sort  (cost=101.37..102.73 rows=544 width=66) (actual time=0.951..0.986 rows=544.00 loops=1)
+  Sort Key: fact_match.kickoff_utc, fact_match.match_id
+  Sort Method: quicksort  Memory: 54kB
+  Buffers: shared hit=10
+  ->  WindowAgg  (cost=59.00..76.65 rows=544 width=66) (actual time=0.342..0.827 rows=544.00 loops=1)
+        Window: w1 AS (PARTITION BY fact_match.home_team_id ORDER BY fact_match.kickoff_utc, fact_match.match_id ROWS BETWEEN '4'::bigint PRECEDING AND CURRENT ROW)
+        Storage: Memory  Maximum Storage: 17kB
+        Buffers: shared hit=10
+        ->  Sort  (cost=58.97..60.33 rows=544 width=26) (actual time=0.332..0.357 rows=544.00 loops=1)
+              Sort Key: fact_match.home_team_id, fact_match.kickoff_utc, fact_match.match_id
+              Sort Method: quicksort  Memory: 50kB
+              Buffers: shared hit=10
+              ->  Result  (cost=0.29..34.25 rows=544 width=26) (actual time=0.012..0.163 rows=544.00 loops=1)
+                    Buffers: shared hit=10
+                    ->  Append  (cost=0.29..28.81 rows=544 width=26) (actual time=0.012..0.121 rows=544.00 loops=1)
+                          Buffers: shared hit=10
+                          ->  Index Only Scan using fact_match_home_form_idx on fact_match  (cost=0.29..13.04 rows=272 width=26) (actual time=0.011..0.047 rows=272.00 loops=1)
+                                Index Cond: (home_team_id = 40)
+                                Heap Fetches: 0
+                                Index Searches: 1
+                                Buffers: shared hit=5
+                          ->  Index Only Scan using fact_match_away_form_idx on fact_match fact_match_1  (cost=0.29..13.04 rows=272 width=26) (actual time=0.005..0.048 rows=272.00 loops=1)
+                                Index Cond: (away_team_id = 40)
+                                Heap Fetches: 0
+                                Index Searches: 1
+                                Buffers: shared hit=5
+Planning Time: 0.284 ms
+Execution Time: 1.034 ms
